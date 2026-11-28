@@ -3,61 +3,362 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kanji Studio · Kết hợp Kanji, Sơ đồ cây, Từ điển Hán Tự, 214 Bộ Thủ &amp; SRS</title>
+  <title>Kanji Studio · Sơ đồ cây Kanji, 214 Bộ Thủ &amp; Từ điển Hán Tự</title>
   <style>
     :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --surface-alt: #F4F2EC;
-      --border: #E5E2DA;
-      --border-strong: #CFCBC0;
-      --text: #1C1917;
-      --text-muted: #57534E;
-      --text-subtle: #78716C;
-      --accent: #DC2626;
-      --accent-dark: #B91C1C;
-      --accent-soft: #FEF2F2;
-      --accent-border: #FECACA;
-      --green: #059669;
-      --green-soft: #ECFDF5;
-      --amber: #D97706;
-      --amber-soft: #FFFBEB;
+      --bg: #FAF9F6; --card: #FFFFFF; --alt: #F3F1EB; --line: #E5E2DA;
+      --text: #1C1917; --muted: #57534E; --red: #DC2626; --red-bg: #FEF2F2;
     }
     * { box-sizing: border-box; }
-    html, body {
-      margin: 0; padding: 0;
-      background: var(--bg); color: var(--text);
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      line-height: 1.45;
     }
     button, input, select { font-family: inherit; }
     button { cursor: pointer; }
-    .font-jp { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; }
-    .font-jp-serif { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif; }
+    .jp { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif; }
+    .jp-sans { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif; }
+    ruby { ruby-align: center; }
+    rt { font-size: 0.48em; color: var(--muted); }
 
-    .container { max-width: 1280px; margin: 0 auto; padding: 0 18px; }
-    .header {
-      position: sticky; top: 0; z-index: 30;
-      background: rgba(250, 249, 246, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+    header {
+      position: sticky; top: 0; z-index: 20; background: rgba(250,249,246,0.96);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(6px);
     }
-    .header-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 12px; min-height: 62px; padding: 8px 0; flex-wrap: wrap;
+    .head-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; flex-wrap: wrap; padding: 8px 0; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; }
+    .logo-box {
+      width: 36px; height: 36px; border-radius: 10px; background: var(--red); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 900;
     }
-    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
-    .brand-logo {
-      width: 38px; height: 38px; border-radius: 11px;
-      background: var(--accent); color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 19px;
-      box-shadow: 0 2px 6px rgba(220,38,38,0.25);
+    .tabs { display: flex; gap: 4px; background: #ECE9E1; padding: 4px; border-radius: 11px; overflow-x: auto; }
+    .tab {
+      border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; white-space: nowrap;
     }
-    .brand-title { font-weight: 800; font-size: 16px; letter-spacing: -0.02em; }
-    .brand-sub { font-size: 11px; color: var(--text-subtle); }
+    .tab.on { background: #fff; color: var(--text); border-color: var(--line); box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
 
-    .nav-tabs {
-      display: flex; align-items: center; gap: 4px;
-      background: #EFECE6; padding: 4
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); }
+    .pad { padding: 16px 18px; }
+    .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .between { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .mt-2 { margin-top: 8px; } .mt-3 { margin-top: 12px; } .mt-4 { margin-top: 16px; }
+
+    .inp, .sel {
+      padding: 7px 11px; border: 1px solid #D6D3CD; border-radius: 9px;
+      background: #fff; font-size: 13px; color: var(--text); outline: none;
+    }
+    .inp:focus { border-color: var(--red); }
+    .chip {
+      padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px;
+      background: var(--bg); font-size: 12px; font-weight: 600;
+    }
+    .chip:hover { border-color: #FCA5A5; background: var(--red-bg); }
+    .chip.on { background: var(--red); color: #fff; border-color: var(--red); }
+    .btn {
+      padding: 7px 12px; border: 1px solid #D6D3CD; border-radius: 9px;
+      background: #fff; font-size: 12px; font-weight: 700;
+    }
+    .btn:hover { background: #F5F5F4; }
+    .btn-red { background: var(--red); color: #fff; border-color: var(--red); }
+    .btn-red:hover { background: #B91C1C; }
+    .btn-dark { background: #1C1917; color: #fff; border-color: #1C1917; }
+
+    .sq {
+      background-color: #FAF9F6; border: 1px solid var(--line);
+      background-image:
+        linear-gradient(to right, transparent calc(50% - 0.5px), rgba(220,38,38,0.16) 50%, transparent calc(50% + 0.5px)),
+        linear-gradient(to bottom, transparent calc(50% - 0.5px), rgba(220,38,38,0.16) 50%, transparent calc(50% + 0.5px));
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+
+    /* Tree Layout */
+    .tree-split { display: grid; grid-template-columns: 1fr 340px; gap: 16px; align-items: start; }
+    @media (max-width: 960px) { .tree-split { grid-template-columns: 1fr; } }
+    .canvas {
+      background-color: #FAF9F6; background-image: radial-gradient(#D6D3CD 1px, transparent 1px);
+      background-size: 18px 18px; overflow: auto; max-height: 600px; position: relative;
+      border-bottom-left-radius: 14px; border-bottom-right-radius: 14px;
+    }
+    .node {
+      position: absolute; z-index: 5; background: #fff; border: 1px solid var(--line);
+      border-radius: 11px; padding: 8px 9px; display: flex; align-items: center; gap: 8px;
+      cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+    }
+    .node.path { border-color: #FCA5A5; }
+    .node.sel { background: var(--red-bg); border: 2px solid var(--red); }
+    .epill {
+      position: absolute; z-index: 6; transform: translate(-50%, -50%);
+      padding: 2px 7px; border-radius: 99px; font-size: 11px; font-weight: 700;
+      background: #fff; color: var(--muted); border: 1px solid var(--line); white-space: nowrap;
+    }
+    .epill.hl { background: var(--red); color: #fff; border-color: var(--red); }
+
+    /* Grids */
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .grid-6 { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 11px; }
+
+    /* Flashcard */
+    .fc-box { perspective: 1000px; height: 290px; cursor: pointer; }
+    .fc-in { position: relative; width: 100%; height: 100%; transition: transform 0.45s; transform-style: preserve-3d; }
+    .fc-in.flip { transform: rotateY(180deg); }
+    .fc-face {
+      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+    .fc-back { transform: rotateY(180deg); justify-content: space-between; align-items: stretch; }
+
+    .modal-bg {
+      position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.42);
+      display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .toast {
+      position: fixed; bottom: 18px; right: 18px; z-index: 60;
+      background: #1C1917; color: #fff; padding: 10px 15px; border-radius: 10px; font-size: 12px; font-weight: 600;
+    }
+    .sdrop { position: relative; }
+    .slist {
+      position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30;
+      background: #fff; border: 1px solid var(--line); border-radius: 10px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.12); max-height: 240px; overflow-y: auto;
+    }
+    .sitem {
+      width: 100%; border: none; border-bottom: 1px solid #F5F5F4; background: #fff;
+      padding: 8px 10px; text-align: left; display: flex; justify-content: space-between; align-items: center;
+    }
+    .sitem:hover { background: var(--red-bg); }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+// 1. 214 BỘ THỦ KHANG HI (Dạng nén siêu gọn)
+const KANGXI_STR = `1|一||1|NHẤT|một
+2|丨|｜|1|CỔN|nét sổ thẳng
+3|丶||1|CHỦ|chấm, điểm
+4|丿|ノ|1|PHIỆT|nét phẩy trái
+5|乙|乚乛|1|ẤT|vị trí thứ hai
+6|亅||1|QUYẾT|sổ có móc
+7|二||2|NHỊ|hai
+8|亠||2|ĐẦU|chóp, nắp
+9|人|亻𠆢|2|NHÂN|người
+10|儿||2|NHI|trẻ con, đôi chân
+11|入||2|NHẬP|vào
+12|八|丷ハ|2|BÁT|tám, chia tách
+13|冂||2|QUYNH|biên giới
+14|冖||2|MỊCH|che phủ
+15|冫||2|BĂNG|nước đá, băng
+16|几||2|KỶ|cái bàn nhỏ
+17|凵||2|KHẢM|há miệng, hố
+18|刀|刂⺉|2|ĐAO|con dao
+19|力||2|LỰC|sức mạnh
+20|勹||2|BAO|bao bọc
+21|匕||2|CHỦY|cái thìa
+22|匚||2|PHƯƠNG|cái hòm
+23|匸||2|HỆ|che đậy
+24|十||2|THẬP|mười
+25|卜||2|BỐC|xem bói
+26|卩|㔾|2|TIẾT|đốt tre, ấn tín
+27|厂||2|HÁN|sườn núi
+28|厶||2|KHƯ|riêng tư
+29|又||2|HỰU|bàn tay phải
+30|口||3|KHẨU|cái miệng
+31|囗||3|VI|vây quanh
+32|土||3|THỔ|đất đai
+33|士||3|SĨ|kẻ sĩ, học giả
+34|夂||3|TRĨ|đi chậm
+35|夊||3|TUY|đi chậm rãi
+36|夕||3|TỊCH|chiều tối
+37|大||3|ĐẠI|to lớn
+38|女||3|NỮ|phụ nữ
+39|子||3|TỬ|con cái
+40|宀||3|MIÊN|mái nhà
+41|寸||3|THỐN|tấc, quy tắc
+42|小|⺌|3|TIỂU|nhỏ bé
+43|尢|尤|3|UÔNG|yếu đuối
+44|尸||3|THI|thân thể, mái che
+45|屮||3|TRIỆT|mầm non
+46|山||3|SƠN|ngọn núi
+47|巛|川|3|XUYÊN|dòng sông
+48|工||3|CÔNG|công việc
+49|己|已巳|3|KỶ|bản thân
+50|巾||3|CÂN|cái khăn
+51|干||3|CAN|cái khiên, khô
+52|幺||3|YÊU|nhỏ nhắn
+53|广||3|NGHIỄM|mái nhà lớn
+54|廴||3|DẪN|bước dài
+55|廾||3|CỦNG|chắp hai tay
+56|弋||3|DẶC|bắn tên
+57|弓||3|CUNG|cái cung
+58|彐|ヨ|3|KỆ|đầu nhím
+59|彡||3|SAM|lông dài
+60|彳||3|XÍCH|bước chân trái
+61|心|忄灬|4|TÂM|trái tim, tâm trí
+62|戈||4|QUA|cây giáo
+63|戶|戸|4|HỘ|cánh cửa
+64|手|扌|4|THỦ|bàn tay
+65|支||4|CHI|cành nhánh
+66|攴|攵|4|PHỘC|đánh khẽ
+67|文||4|VĂN|văn chương
+68|斗||4|ĐẨU|cái đấu
+69|斤||4|CÂN|cái rìu
+70|方||4|PHƯƠNG|phương hướng
+71|无||4|VÔ|không có
+72|日||4|NHẬT|mặt trời, ngày
+73|曰||4|VIẾT|nói rằng
+74|月||4|NGUYỆT|mặt trăng, tháng
+75|木||4|MỘC|cây cối, gỗ
+76|欠||4|KHIẾM|thiếu thốn
+77|止||4|CHỈ|dừng lại
+78|歹||4|ĐÃI|xương tàn
+79|殳||4|THÙ|binh khí dài
+80|毋|母|4|MẪU|chớ đừng / mẹ
+81|比||4|TỶ|so sánh
+82|毛||4|MAO|lông, tóc
+83|氏||4|THỊ|họ, gia tộc
+84|气||4|KHÍ|hơi thở
+85|水|氵|4|THỦY|nước
+86|火|灬|4|HỎA|lửa
+87|爪|爫|4|TRẢO|móng vuốt
+88|父||4|PHỤ|người cha
+89|爻||4|HÀO|hào quẻ
+90|爿||4|TƯỜNG|mảnh gỗ
+91|片||4|PHIẾN|mảnh, tấm
+92|牙||4|NHA|răng nanh
+93|牛|牜|4|NGƯU|con trâu, bò
+94|犬|犭|4|KHUYỂN|con chó
+95|玄||5|HUYỀN|màu đen huyền
+96|玉|王|5|NGỌC|đá quý, vua
+97|瓜||5|QUA|quả dưa
+98|瓦||5|NGÕA|ngói, gốm
+99|甘||5|CAM|vị ngọt
+100|生||5|SINH|sinh sống
+101|用||5|DỤNG|sử dụng
+102|田||5|ĐIỀN|ruộng đồng
+103|疋||5|SƠ|tấm vải
+104|疒||5|NẠCH|bệnh tật
+105|癶||5|BÁT|gạt chân
+106|白||5|BẠCH|màu trắng
+107|皮||5|BÌ|da, vỏ
+108|皿||5|MÃNH|bát đĩa
+109|目||5|MỤC|con mắt
+110|矛||5|MÂU|cây giáo
+111|矢||5|THỈ|mũi tên
+112|石||5|THẠCH|hòn đá
+113|示|礻|5|THỊ|bàn thờ, thần linh
+114|禸||5|NHỰU|dấu chân
+115|禾||5|HÒA|cây lúa
+116|穴||5|HUYỆT|hang động
+117|立||5|LẬP|đứng thẳng
+118|竹|⺮|6|TRÚC|cây tre
+119|米||6|MỄ|hạt gạo
+120|糸||6|MỊCH|sợi tơ
+121|缶||6|PHẪU|vò sành
+122|网|罒|6|VÕNG|tấm lưới
+123|羊||6|DƯƠNG|con dê
+124|羽||6|VŨ|lông vũ
+125|老|耂|6|LÃO|người già
+126|而||6|NHI|bộ râu, mà
+127|耒||6|LỖI|cái cày
+128|耳||6|NHĨ|lỗ tai
+129|聿||6|DUẬT|bút lông
+130|肉|月|6|NHỤC|thịt
+131|臣||6|THẦN|bề tôi
+132|自||6|TỰ|tự thân
+133|至||6|CHÍ|đến nơi
+134|臼||6|CỮU|cái cối
+135|舌||6|THIỆT|cái lưỡi
+136|舛||6|SUYỄN|sai lầm
+137|舟||6|CHU|con thuyền
+138|艮||6|CẤN|dừng lại
+139|色||6|SẮC|màu sắc
+140|艸|艹|6|THẢO|cỏ cây
+141|虍||6|HÔ|vằn hổ
+142|虫||6|TRÙNG|côn trùng
+143|血||6|HUYẾT|máu
+144|行||6|HÀNH|đi lại
+145|衣|衤|6|Y|quần áo
+146|襾|西|6|Á|che đậy, hướng tây
+147|見||7|KIẾN|nhìn thấy
+148|角||7|GIÁC|cái sừng, góc
+149|言||7|NGÔN|lời nói
+150|谷||7|CỐC|thung lũng
+151|豆||7|ĐẬU|hạt đậu
+152|豕||7|THỈ|con lợn
+153|豸||7|TRÃI|loài thú
+154|貝||7|BỐI|vỏ sò, tiền bạc
+155|赤||7|XÍCH|màu đỏ
+156|走||7|TẨU|chạy
+157|足||7|TÚC|bàn chân
+158|身||7|THÂN|thân thể
+159|車||7|XA|chiếc xe
+160|辛||7|TÂN|vị cay, vất vả
+161|辰||7|THẦN|buổi sáng
+162|辵|辶|7|SƯỚC|bước đi
+163|邑|阝|7|ẤP|vùng đất
+164|酉||7|DẬU|bình rượu
+165|釆||7|BIỆN|phân biệt
+166|里||7|LÝ|làng quê
+167|金||8|KIM|kim loại, vàng
+168|長||8|TRƯỜNG|dài lâu
+169|門||8|MÔN|cổng, cửa
+170|阜|阝|8|PHỤ|gò đất
+171|隶||8|ĐÃI|kịp đến
+172|隹||8|CHUY|chim đuôi ngắn
+173|雨||8|VŨ|cơn mưa
+174|靑|青|8|THANH|màu xanh
+175|非||8|PHI|không phải
+176|面||9|DIỆN|khuôn mặt
+177|革||9|CÁCH|da thú, cải cách
+178|韋||9|VI|da thuộc
+179|韭||9|CỬU|cây hẹ
+180|音||9|ÂM|âm thanh
+181|頁||9|HIỆT|cái đầu, trang
+182|風||9|PHONG|cơn gió
+183|飛||9|PHI|bay lượn
+184|食||9|THỰC|ăn uống
+185|首||9|THỦ|cái đầu
+186|香||9|HƯƠNG|mùi thơm
+187|馬||10|MÃ|con ngựa
+188|骨||10|CỐT|xương cốt
+189|高||10|CAO|cao lớn
+190|髟||10|TIÊU|mái tóc dài
+191|鬥||10|ĐẤU|chiến đấu
+192|鬯||10|SƯỚNG|rượu thơm
+193|鬲||10|CÁCH|đỉnh ba chân
+194|鬼||10|QUỶ|ma quỷ
+195|魚||11|NGƯ|con cá
+196|鳥||11|ĐIỂU|loài chim
+197|鹵||11|LỖ|đất mặn
+198|鹿||11|LỘC|con hươu
+199|麥||11|MẠCH|lúa mì
+200|麻||11|MA|cây gai
+201|黃|黄|12|HOÀNG|màu vàng
+202|黍||12|THỬ|cây kê
+203|黑|黒|12|HẮC|màu đen
+204|黹||12|CHỈ|may thêu
+205|黽||13|MẪN|con ếch
+206|鼎||13|ĐỈNH|đỉnh đồng
+207|鼓||13|CỔ|cái trống
+208|鼠||13|THỬ|con chuột
+209|鼻||14|TỴ|cái mũi
+210|齊|斉|14|TỀ|chỉnh tề
+211|齒|歯|15|XỈ|hàm răng
+212|龍|竜|16|LONG|con rồng
+213|龜|亀|16|QUY|con rùa
+214|龠||17|DƯỢC|ống sáo cổ`;
+
+// 2. DỮ LIỆU KANJI ĐA TẦNG CHO SƠ ĐỒ CÂY & TỪ ĐIỂN
+const KANJI_DB = [
+  // Nhóm Thổ & Tự
+  { k: "土", hv: "THỔ", vi: "đất đai", on: "ド・ト", kun: "つち", jlpt: "N5", st: 3, c: ["土"], ex: [["土曜日","どようび","Thứ Bảy"],["土地","とち","Đất đai"]] },
+  { k: "地", hv: "ĐỊA", vi: "đất, địa điểm", on: "チ・ジ", kun: "", jlpt: "N4", st: 6, c: ["土","也"], ex: [["地図","ちず","Bản đồ"],["地下鉄","ちかてつ","Tàu điện ngầm"]] },
+  { k: "寺", hv: "TỰ", vi: "ngôi chùa", on: "ジ", kun: "てら", jlpt: "N3", st: 6, c: ["土","寸"], ex: [["お寺","おてら","Ngôi chùa"],["寺院","じいん","Chùa chiền"]] },
+  { k: "時", hv: "THỜI", vi: "thời gian, giờ", on: "ジ", kun: "とき", jlpt: "N5", st: 10, c: ["寺","日"], ex: [["時間","じかん","Thời gian"],["時計","とけい","Đồng hồ"]] },
+  { k: "持", hv: "TRÌ", vi: "cầm nắm, mang", on: "ジ", kun: "もつ", jlpt: "N4", st: 9, c: ["寺","扌"], ex: [["持つ","もつ","Cầm, mang"],["気持ち","きもち","Tâm trạng"]] },
+  { k: "待", hv: "ĐÃI", vi: "chờ đợi, tiếp đãi", on: "タイ", kun: "まつ", jlpt: "N4", st: 9, c: ["寺","彳"], ex: [["待つ","まつ","Đợi"],["期待","きたい","Kỳ vọng"]] },
+  { k: "特", hv: "ĐẶC", vi: "đặc biệt", on: "トク", kun: "", jlpt: "N4", st: 10, c: ["寺","牛"], ex: [["特別","とくべつ","Đặc biệt"],["特徴","とくちょう","Đặc trưng"]] },
+  { k: "等
