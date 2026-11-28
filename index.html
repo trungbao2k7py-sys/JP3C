@@ -209,4 +209,1348 @@ const KANJI_DB = [
   { kanji: "意", hanViet: "Ý", meaningVi: "ý nghĩa, ý chí", on: "イ", kun: "", jlpt: "N4", strokes: 13, components: ["音", "心"], examples: [{ w: "意味", f: "<ruby>意<rt>い</rt></ruby><ruby>味<rt>み</rt></ruby>", m: "Ý nghĩa" }, { w: "意見", f: "<ruby>意<rt>い</rt></ruby><ruby>見<rt>けん</rt></ruby>", m: "Ý kiến" }] },
   { kanji: "億", hanViet: "ỨC", meaningVi: "một trăm triệu", on: "オク", kun: "", jlpt: "N3", strokes: 15, components: ["意", "亻"], examples: [{ w: "一億", f: "<ruby>一<rt>いち</rt></ruby><ruby>億<rt>おく</rt></ruby>", m: "Một trăm triệu" }, { w: "億万長者", f: "<ruby>億<rt>おく</rt></ruby><ruby>万<rt>まん</rt></ruby><ruby>長<rt>ちょう</rt></ruby><ruby>者<rt>じゃ</rt></ruby>", m: "Tỷ phú" }] },
   { kanji: "憶", hanViet: "ỨC", meaningVi: "ký ức, nhớ lại", on: "オク", kun: "", jlpt: "N2", strokes: 16, components: ["意", "忄"], examples: [{ w: "記憶", f: "<ruby>記<rt>き</rt></ruby><ruby>憶<rt>おく</rt></ruby>", m: "Ký ức, trí nhớ" }, { w: "思い出", f: "<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>", m: "Kỷ niệm" }] },
-  { kanji: "暗", hanViet: "ÁM", meaningVi: "tối tăm, âm thầm", on: "アン", kun: "くら.い", jlpt: "N4", strokes: 13, components: ["音",
+  { kanji: "暗", hanViet: "ÁM", meaningVi: "tối tăm, âm thầm", on: "アン", kun: "くら.い", jlpt: "N4", strokes: 13, components: ["音", "日"], examples: [{ w: "暗い", f: "<ruby>暗<rt>くら</rt></ruby>い", m: "Tối tăm" }, { w: "暗記", f: "<ruby>暗<rt>あん</rt></ruby><ruby>記<rt>き</rt></ruby>", m: "Học thuộc lòng" }] },
+  { kanji: "星", hanViet: "TINH", meaningVi: "ngôi sao", on: "セイ・ショウ", kun: "ほし", jlpt: "N3", strokes: 9, components: ["日", "生"], examples: [{ w: "星空", f: "<ruby>星<rt>ほし</rt></ruby><ruby>空<rt>ぞら</rt></ruby>", m: "Bầu trời sao" }, { w: "衛星", f: "<ruby>衛<rt>えい</rt></ruby><ruby>星<rt>せい</rt></ruby>", m: "Vệ tinh" }] },
+  { kanji: "映", hanViet: "ÁNH", meaningVi: "phản chiếu, chiếu phim", on: "エイ", kun: "うつ.る", jlpt: "N4", strokes: 9, components: ["日", "央"], examples: [{ w: "映画", f: "<ruby>映<rt>えい</rt></ruby><ruby>画<rt>が</rt></ruby>", m: "Điện ảnh, phim" }, { w: "反映", f: "<ruby>反<rt>はん</rt></ruby><ruby>映<rt>えい</rt></ruby>", m: "Phản ánh" }] },
+  { kanji: "借", hanViet: "TÁ", meaningVi: "vay, mượn", on: "シャク", kun: "か.りる", jlpt: "N4", strokes: 10, components: ["昔", "亻"], examples: [{ w: "借りる", f: "<ruby>借<rt>か</rt></ruby>りる", m: "Mượn" }, { w: "借金", f: "<ruby>借<rt>しゃっ</rt></ruby><ruby>金<rt>きん</rt></ruby>", m: "Tiền nợ" }] },
+  { kanji: "惜", hanViet: "TÍCH", meaningVi: "tiếc nuối, quý trọng", on: "セキ", kun: "お.しい", jlpt: "N2", strokes: 11, components: ["昔", "忄"], examples: [{ w: "惜しい", f: "<ruby>惜<rt>お</rt></ruby>しい", m: "Đáng tiếc" }, { w: "愛惜", f: "<ruby>愛<rt>あい</rt></ruby><ruby>惜<rt>せき</rt></ruby>", m: "Yêu quý" }] },
+
+  // --- NHÓM THANH (青) ---
+  { kanji: "青", hanViet: "THANH", meaningVi: "màu xanh, tuổi trẻ", on: "セイ・ショウ", kun: "あお", jlpt: "N4", strokes: 8, components: ["青"], examples: [{ w: "青い", f: "<ruby>青<rt>あお</rt></ruby>い", m: "Màu xanh" }, { w: "青年", f: "<ruby>青<rt>せい</rt></ruby><ruby>年<rt>ねん</rt></ruby>", m: "Thanh niên" }] },
+  { kanji: "晴", hanViet: "TÌNH", meaningVi: "trời quang, nắng đẹp", on: "セイ", kun: "は.れる", jlpt: "N3", strokes: 12, components: ["青", "日"], examples: [{ w: "晴れ", f: "<ruby>晴<rt>は</rt></ruby>れ", m: "Trời nắng" }, { w: "素晴らしい", f: "<ruby>素<rt>す</rt></ruby><ruby>晴<rt>ば</rt></ruby>らしい", m: "Tuyệt vời" }] },
+  { kanji: "清", hanViet: "THANH", meaningVi: "trong sạch, thanh khiết", on: "セイ・ショウ", kun: "きよ.い", jlpt: "N2", strokes: 11, components: ["青", "氵"], examples: [{ w: "清掃", f: "<ruby>清<rt>せい</rt></ruby><ruby>掃<rt>そう</rt></ruby>", m: "Dọn dẹp vệ sinh" }, { w: "清潔", f: "<ruby>清<rt>せい</rt></ruby><ruby>潔<rt>けつ</rt></ruby>", m: "Sạch sẽ" }] },
+  { kanji: "情", hanViet: "TÌNH", meaningVi: "tình cảm, thông tin", on: "ジョウ・セイ", kun: "なさ.け", jlpt: "N3", strokes: 11, components: ["青", "忄"], examples: [{ w: "情報", f: "<ruby>情<rt>じょう</rt></ruby><ruby>報<rt>ほう</rt></ruby>", m: "Thông tin" }, { w: "感情", f: "<ruby>感<rt>かん</rt></ruby><ruby>情<rt>じょう</rt></ruby>", m: "Cảm xúc" }] },
+  { kanji: "精", hanViet: "TINH", meaningVi: "tinh hoa, tinh thần", on: "セイ・ショウ", kun: "", jlpt: "N2", strokes: 14, components: ["青", "米"], examples: [{ w: "精神", f: "<ruby>精<rt>せい</rt></ruby><ruby>神<rt>しん</rt></ruby>", m: "Tinh thần" }, { w: "精密", f: "<ruby>精<rt>せい</rt></ruby><ruby>密<rt>みつ</rt></ruby>", m: "Chính xác, tinh vi" }] },
+  { kanji: "請", hanViet: "THỈNH", meaningVi: "thỉnh cầu, yêu cầu", on: "セイ・シン", kun: "こ.う・う.ける", jlpt: "N2", strokes: 15, components: ["青", "言"], examples: [{ w: "請求", f: "<ruby>請<rt>せい</rt></ruby><ruby>求<rt>きゅう</rt></ruby>", m: "Yêu cầu thanh toán" }, { w: "申請", f: "<ruby>申<rt>しん</rt></ruby><ruby>請<rt>せい</rt></ruby>", m: "Đăng ký, nộp đơn" }] },
+  { kanji: "静", hanViet: "TĨNH", meaningVi: "yên tĩnh", on: "セイ・ジョウ", kun: "しず.か", jlpt: "N3", strokes: 14, components: ["青", "争"], examples: [{ w: "静か", f: "<ruby>静<rt>しず</rt></ruby>か", m: "Yên tĩnh" }, { w: "冷静", f: "<ruby>冷<rt>れい</rt></ruby><ruby>静<rt>せい</rt></ruby>", m: "Bình tĩnh" }] },
+
+  // --- NHÓM KHẨU (口) & CỔ (古) ---
+  { kanji: "口", hanViet: "KHẨU", meaningVi: "cái miệng, cửa ra vào", on: "コウ・ク", kun: "くち", jlpt: "N5", strokes: 3, components: ["口"], examples: [{ w: "入口", f: "<ruby>入<rt>いり</rt></ruby><ruby>口<rt>ぐち</rt></ruby>", m: "Lối vào" }, { w: "人口", f: "<ruby>人<rt>じん</rt></ruby><ruby>口<rt>こう</rt></ruby>", m: "Dân số" }] },
+  { kanji: "古", hanViet: "CỔ", meaningVi: "xưa cũ", on: "コ", kun: "ふる.い", jlpt: "N4", strokes: 5, components: ["口", "十"], examples: [{ w: "古い", f: "<ruby>古<rt>ふる</rt></ruby>い", m: "Cũ" }, { w: "中古", f: "<ruby>中<rt>ちゅう</rt></ruby><ruby>古<rt>こ</rt></ruby>", m: "Đồ cũ đã qua sử dụng" }] },
+  { kanji: "固", hanViet: "CỐ", meaningVi: "kiên cố, cứng chắc", on: "コ", kun: "かた.い", jlpt: "N2", strokes: 8, components: ["古", "囗"], examples: [{ w: "固定", f: "<ruby>固<rt>こ</rt></ruby><ruby>定<rt>てい</rt></ruby>", m: "Cố định" }, { w: "頑固", f: "<ruby>頑<rt>がん</rt></ruby><ruby>固<rt>こ</rt></ruby>", m: "Cứng đầu" }] },
+  { kanji: "個", hanViet: "CÁ", meaningVi: "cá thể, cái", on: "コ", kun: "", jlpt: "N3", strokes: 10, components: ["固", "亻"], examples: [{ w: "個人", f: "<ruby>個<rt>こ</rt></ruby><ruby>人<rt>じん</rt></ruby>", m: "Cá nhân" }, { w: "個性", f: "<ruby>個<rt>こ</rt></ruby><ruby>性<rt>せい</rt></ruby>", m: "Cá tính" }] },
+  { kanji: "故", hanViet: "CỐ", meaningVi: "nguyên cớ, cố hương", on: "コ", kun: "ゆえ", jlpt: "N2", strokes: 9, components: ["古", "攵"], examples: [{ w: "事故", f: "<ruby>事<rt>じ</rt></ruby><ruby>故<rt>こ</rt></ruby>", m: "Tai nạn, sự cố" }, { w: "故障", f: "<ruby>故<rt>こ</rt></ruby><ruby>障<rt>しょう</rt></ruby>", m: "Hỏng hóc" }] },
+  { kanji: "枯", hanViet: "KHÔ", meaningVi: "khô héo", on: "コ", kun: "か.れる", jlpt: "N2", strokes: 9, components: ["古", "木"], examples: [{ w: "枯れる", f: "<ruby>枯<rt>か</rt></ruby>れる", m: "Héo úa" }, { w: "枯葉", f: "<ruby>枯<rt>か</rt></ruby>れ<ruby>葉<rt>は</rt></ruby>", m: "Lá khô" }] },
+  { kanji: "苦", hanViet: "KHỔ", meaningVi: "đắng, đau khổ", on: "ク", kun: "くる.しい・にが.い", jlpt: "N3", strokes: 8, components: ["古", "艹"], examples: [{ w: "苦手", f: "<ruby>苦<rt>にが</rt></ruby><ruby>手<rt>て</rt></ruby>", m: "Kém, không giỏi" }, { w: "苦労", f: "<ruby>苦<rt>く</rt></ruby><ruby>労<rt>ろう</rt></ruby>", m: "Vất vả" }] },
+  { kanji: "居", hanViet: "CƯ", meaningVi: "cư trú, ở", on: "キョ", kun: "い.る", jlpt: "N3", strokes: 8, components: ["古", "尸"], examples: [{ w: "居酒屋", f: "<ruby>居<rt>い</rt></ruby><ruby>酒<rt>ざか</rt></ruby><ruby>屋<rt>や</rt></ruby>", m: "Quán nhậu kiểu Nhật" }, { w: "住居", f: "<ruby>住<rt>じゅう</rt></ruby><ruby>居<rt>きょ</rt></ruby>", m: "Nơi cư trú" }] },
+  { kanji: "和", hanViet: "HÒA", meaningVi: "hòa bình, hài hòa", on: "ワ・オ", kun: "やわ.らぐ", jlpt: "N3", strokes: 8, components: ["口", "禾"], examples: [{ w: "平和", f: "<ruby>平<rt>へい</rt></ruby><ruby>和<rt>わ</rt></ruby>", m: "Hòa bình" }, { w: "和食", f: "<ruby>和<rt>わ</rt></ruby><ruby>食<rt>しょく</rt></ruby>", m: "Ẩm thực Nhật" }] },
+  { kanji: "召", hanViet: "TRIỆU", meaningVi: "triệu tập, vời", on: "ショウ", kun: "め.す", jlpt: "N1", strokes: 5, components: ["口", "刀"], examples: [{ w: "召喚", f: "<ruby>召<rt>しょう</rt></ruby><ruby>喚<rt>かん</rt></ruby>", m: "Triệu hồi" }, { w: "召し上がる", f: "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる", m: "Dùng bữa (kính ngữ)" }] },
+  { kanji: "紹", hanViet: "THIỆU", meaningVi: "giới thiệu, nối tiếp", on: "ショウ", kun: "", jlpt: "N3", strokes: 11, components: ["召", "糸"], examples: [{ w: "紹介", f: "<ruby>紹<rt>しょう</rt></ruby><ruby>介<rt>かい</rt></ruby>", m: "Giới thiệu" }, { w: "自己紹介", f: "<ruby>自<rt>じ</rt></ruby><ruby>己<rt>こ</rt></ruby><ruby>紹<rt>しょう</rt></ruby><ruby>介<rt>かい</rt></ruby>", m: "Tự giới thiệu" }] },
+  { kanji: "招", hanViet: "CHIÊU", meaningVi: "mời gọi, vẫy gọi", on: "ショウ", kun: "まね.く", jlpt: "N3", strokes: 8, components: ["召", "扌"], examples: [{ w: "招待", f: "<ruby>招<rt>しょう</rt></ruby><ruby>待<rt>たい</rt></ruby>", m: "Chiêu đãi, mời" }, { w: "招き猫", f: "<ruby>招<rt>まね</rt></ruby>き<ruby>猫<rt>ねこ</rt></ruby>", m: "Mèo thần tài vẫy tay" }] },
+  { kanji: "照", hanViet: "CHIẾU", meaningVi: "chiếu sáng, đối chiếu", on: "ショウ", kun: "て.らす", jlpt: "N2", strokes: 13, components: ["召", "日", "灬"], examples: [{ w: "照明", f: "<ruby>照<rt>しょう</rt></ruby><ruby>明<rt>めい</rt></ruby>", m: "Chiếu sáng" }, { w: "参照", f: "<ruby>参<rt>さん</rt></ruby><ruby>照<rt>しょう</rt></ruby>", m: "Tham chiếu" }] },
+  { kanji: "品", hanViet: "PHẨM", meaningVi: "sản phẩm, phẩm chất", on: "ヒン", kun: "しな", jlpt: "N4", strokes: 9, components: ["口"], examples: [{ w: "商品", f: "<ruby>商<rt>しょう</rt></ruby><ruby>品<rt>ひん</rt></ruby>", m: "Hàng hóa" }, { w: "作品", f: "<ruby>作<rt>さく</rt></ruby><ruby>品<rt>ひん</rt></ruby>", m: "Tác phẩm" }] },
+  { kanji: "操", hanViet: "THAO", meaningVi: "thao tác, điều khiển", on: "ソウ", kun: "あやつ.る", jlpt: "N2", strokes: 16, components: ["品", "扌", "木"], examples: [{ w: "操作", f: "<ruby>操<rt>そう</rt></ruby><ruby>作<rt>さ</rt></ruby>", m: "Thao tác" }, { w: "体操", f: "<ruby>体<rt>たい</rt></ruby><ruby>操<rt>そう</rt></ruby>", m: "Thể dục" }] },
+  { kanji: "員", hanViet: "VIÊN", meaningVi: "thành viên, nhân viên", on: "イン", kun: "", jlpt: "N4", strokes: 10, components: ["口", "貝"], examples: [{ w: "会社員", f: "<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby><ruby>員<rt>いん</rt></ruby>", m: "Nhân viên công ty" }, { w: "全員", f: "<ruby>全<rt>ぜん</rt></ruby><ruby>員<rt>いん</rt></ruby>", m: "Toàn thể thành viên" }] },
+  { kanji: "損", hanViet: "TỔN", meaningVi: "tổn thất, thiệt hại", on: "ソン", kun: "そこ.なう", jlpt: "N2", strokes: 13, components: ["員", "扌"], examples: [{ w: "損害", f: "<ruby>損<rt>そん</rt></ruby><ruby>害<rt>がい</rt></ruby>", m: "Thiệt hại" }, { w: "損得", f: "<ruby>損<rt>そん</rt></ruby><ruby>得<rt>とく</rt></ruby>", m: "Được và mất" }] },
+
+  // --- NHÓM MÔN (門) ---
+  { kanji: "門", hanViet: "MÔN", meaningVi: "cổng, cửa, chuyên môn", on: "モン", kun: "かど", jlpt: "N4", strokes: 8, components: ["門"], examples: [{ w: "専門", f: "<ruby>専<rt>せん</rt></ruby><ruby>門<rt>もん</rt></ruby>", m: "Chuyên môn" }, { w: "正門", f: "<ruby>正<rt>せい</rt></ruby><ruby>門<rt>もん</rt></ruby>", m: "Cổng chính" }] },
+  { kanji: "間", hanViet: "GIAN", meaningVi: "khoảng giữa, thời gian", on: "カン・ケン", kun: "あいだ・ま", jlpt: "N5", strokes: 12, components: ["門", "日"], examples: [{ w: "人間", f: "<ruby>人<rt>にん</rt></ruby><ruby>間<rt>げん</rt></ruby>", m: "Con người" }, { w: "間違い", f: "<ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>い", m: "Sai lầm" }] },
+  { kanji: "簡", hanViet: "GIẢN", meaningVi: "đơn giản, ngắn gọn", on: "カン", kun: "", jlpt: "N2", strokes: 18, components: ["間", "竹"], examples: [{ w: "簡単", f: "<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>", m: "Đơn giản" }, { w: "簡潔", f: "<ruby>簡<rt>かん</rt></ruby><ruby>潔<rt>けつ</rt></ruby>", m: "Ngắn gọn, súc tích" }] },
+  { kanji: "問", hanViet: "VẤN", meaningVi: "hỏi, vấn đề", on: "モン", kun: "と.う", jlpt: "N4", strokes: 11, components: ["門", "口"], examples: [{ w: "質問", f: "<ruby>質<rt>しつ</rt></ruby><ruby>問<rt>もん</rt></ruby>", m: "Câu hỏi" }, { w: "問題", f: "<ruby>問<rt>もん</rt></ruby><ruby>題<rt>だい</rt></ruby>", m: "Vấn đề" }] },
+  { kanji: "聞", hanViet: "VĂN", meaningVi: "nghe, hỏi thăm", on: "ブン・モン", kun: "き.く", jlpt: "N5", strokes: 14, components: ["門", "耳"], examples: [{ w: "新聞", f: "<ruby>新<rt>しん</rt></ruby><ruby>聞<rt>ぶん</rt></ruby>", m: "Báo chí" }, { w: "聞く", f: "<ruby>聞<rt>き</rt></ruby>く", m: "Nghe, hỏi" }] },
+  { kanji: "開", hanViet: "KHAI", meaningVi: "mở ra, bắt đầu", on: "カイ", kun: "ひら.く・あ.く", jlpt: "N4", strokes: 12, components: ["門", "廾"], examples: [{ w: "開く", f: "<ruby>開<rt>あ</rt></ruby>く", m: "Mở" }, { w: "開始", f: "<ruby>開<rt>かい</rt></ruby><ruby>始<rt>し</rt></ruby>", m: "Bắt đầu" }] },
+  { kanji: "閉", hanViet: "BẾ", meaningVi: "đóng lại", on: "ヘイ", kun: "と.じる・し.める", jlpt: "N3", strokes: 11, components: ["門", "才"], examples: [{ w: "閉める", f: "<ruby>閉<rt>し</rt></ruby>める", m: "Đóng cửa" }, { w: "閉店", f: "<ruby>閉<rt>へい</rt></ruby><ruby>店<rt>てん</rt></ruby>", m: "Đóng cửa tiệm" }] },
+  { kanji: "潤", hanViet: "NHUẬN", meaningVi: "ẩm ướt, lợi nhuận", on: "ジュン", kun: "うるお.う", jlpt: "N1", strokes: 15, components: ["門", "王", "氵"], examples: [{ w: "利益・潤い", f: "<ruby>潤<rt>うるお</rt></ruby>い", m: "Độ ẩm, sự phong phú" }, { w: "潤滑", f: "<ruby>潤<rt>じゅん</rt></ruby><ruby>滑<rt>かつ</rt></ruby>", m: "Trơn tru, bôi trơn" }] },
+
+  // --- NHÓM NHÂN (人 / 亻) ---
+  { kanji: "人", hanViet: "NHÂN", meaningVi: "con người", on: "ジン・ニン", kun: "ひと", jlpt: "N5", strokes: 2, components: ["人"], examples: [{ w: "日本人", f: "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>人<rt>じん</rt></ruby>", m: "Người Nhật" }, { w: "一人", f: "<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>", m: "Một người" }] },
+  { kanji: "信", hanViet: "TÍN", meaningVi: "tin tưởng, tín hiệu", on: "シン", kun: "", jlpt: "N3", strokes: 9, components: ["亻", "言"], examples: [{ w: "信じる", f: "<ruby>信<rt>しん</rt></ruby>じる", m: "Tin tưởng" }, { w: "信号", f: "<ruby>信<rt>しん</rt></ruby><ruby>号<rt>ごう</rt></ruby>", m: "Đèn tín hiệu" }] },
+  { kanji: "作", hanViet: "TÁC", meaningVi: "làm, chế tác", on: "サク・サ", kun: "つく.る", jlpt: "N4", strokes: 7, components: ["亻", "乍"], examples: [{ w: "作る", f: "<ruby>作<rt>つく</rt></ruby>る", m: "Làm, chế tạo" }, { w: "作文", f: "<ruby>作<rt>さく</rt></ruby><ruby>文<rt>ぶん</rt></ruby>", m: "Bài tập làm văn" }] },
+  { kanji: "昨", hanViet: "TẠC", meaningVi: "ngày hôm qua", on: "サク", kun: "", jlpt: "N3", strokes: 9, components: ["日", "乍"], examples: [{ w: "昨日", f: "<ruby>昨<rt>きの</rt></ruby><ruby>日<rt>う</rt></ruby>", m: "Hôm qua" }, { w: "昨年", f: "<ruby>昨<rt>さく</rt></ruby><ruby>年<rt>ねん</rt></ruby>", m: "Năm ngoái" }] },
+  { kanji: "仕", hanViet: "SĨ", meaningVi: "phụng sự, công việc", on: "シ・ジ", kun: "つか.える", jlpt: "N4", strokes: 5, components: ["亻", "士"], examples: [{ w: "仕事", f: "<ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>", m: "Công việc" }, { w: "仕方", f: "<ruby>仕<rt>し</rt></ruby><ruby>方<rt>かた</rt></ruby>", m: "Cách làm" }] },
+  { kanji: "代", hanViet: "ĐẠI", meaningVi: "thay thế, thế hệ", on: "ダイ・タイ", kun: "か.わる", jlpt: "N4", strokes: 5, components: ["亻", "弋"], examples: [{ w: "時代", f: "<ruby>時<rt>じ</rt></ruby><ruby>代<rt>だい</rt></ruby>", m: "Thời đại" }, { w: "代わり", f: "<ruby>代<rt>か</rt></ruby>わり", m: "Sự thay thế" }] },
+  { kanji: "貸", hanViet: "THẢI", meaningVi: "cho vay, cho mượn", on: "タイ", kun: "か.す", jlpt: "N4", strokes: 12, components: ["代", "貝"], examples: [{ w: "貸す", f: "<ruby>貸<rt>か</rt></ruby>す", m: "Cho mượn" }, { w: "賃貸", f: "<ruby>賃<rt>ちん</rt></ruby><ruby>貸<rt>たい</rt></ruby>", m: "Cho thuê" }] },
+  { kanji: "住", hanViet: "TRÚ", meaningVi: "cư trú, sinh sống", on: "ジュウ", kun: "す.む", jlpt: "N4", strokes: 7, components: ["亻", "主"], examples: [{ w: "住む", f: "<ruby>住<rt>す</rt></ruby>む", m: "Sống ở" }, { w: "住所", f: "<ruby>住<rt>じゅう</rt></ruby><ruby>所<rt>しょ</rt></ruby>", m: "Địa chỉ" }] },
+  { kanji: "注", hanViet: "CHÚ", meaningVi: "rót, chú ý", on: "チュウ", kun: "そそ.ぐ", jlpt: "N4", strokes: 8, components: ["氵", "主"], examples: [{ w: "注意", f: "<ruby>注<rt>ちゅう</rt></ruby><ruby>意<rt>い</rt></ruby>", m: "Chú ý" }, { w: "注文", f: "<ruby>注<rt>ちゅう</rt></ruby><ruby>文<rt>もん</rt></ruby>", m: "Gọi món, đặt hàng" }] },
+  { kanji: "柱", hanViet: "TRỤ", meaningVi: "cái cột, trụ cột", on: "チュウ", kun: "はしら", jlpt: "N2", strokes: 9, components: ["木", "主"], examples: [{ w: "電柱", f: "<ruby>電<rt>でん</rt></ruby><ruby>柱<rt>ちゅう</rt></ruby>", m: "Cột điện" }, { w: "大黒柱", f: "<ruby>大<rt>だい</rt></ruby><ruby>黒<rt>こく</rt></ruby><ruby>柱<rt>ばしら</rt></ruby>", m: "Trụ cột gia đình" }] },
+  { kanji: "使", hanViet: "SỬ", meaningVi: "sử dụng, sứ giả", on: "シ", kun: "つか.う", jlpt: "N4", strokes: 8, components: ["亻", "吏"], examples: [{ w: "使う", f: "<ruby>使<rt>つか</rt></ruby>う", m: "Sử dụng" }, { w: "大使館", f: "<ruby>大<rt>たい</rt></ruby><ruby>使<rt>し</rt></ruby><ruby>館<rt>かん</rt></ruby>", m: "Đại sứ quán" }] },
+  { kanji: "優", hanViet: "ƯU", meaningVi: "ưu tú, dịu dàng", on: "ユウ", kun: "やさ.しい・すぐ.れる", jlpt: "N3", strokes: 17, components: ["亻", "憂"], examples: [{ w: "優しい", f: "<ruby>優<rt>やさ</rt></ruby>しい", m: "Dịu dàng, tốt bụng" }, { w: "優勝", f: "<ruby>優<rt>ゆう</rt></ruby><ruby>勝<rt>しょう</rt></ruby>", m: "Vô địch" }] },
+
+  // --- NHÓM THỦY (水 / 氵) & HOẠT (活) ---
+  { kanji: "水", hanViet: "THỦY", meaningVi: "nước", on: "スイ", kun: "みず", jlpt: "N5", strokes: 4, components: ["水"], examples: [{ w: "水曜日", f: "<ruby>水<rt>すい</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>", m: "Thứ Tư" }, { w: "水道", f: "<ruby>水<rt>すい</rt></ruby><ruby>道<rt>どう</rt></ruby>", m: "Nước máy" }] },
+  { kanji: "海", hanViet: "HẢI", meaningVi: "biển cả", on: "カイ", kun: "うみ", jlpt: "N4", strokes: 9, components: ["氵", "毎"], examples: [{ w: "海外", f: "<ruby>海<rt>かい</rt></ruby><ruby>外<rt>がい</rt></ruby>", m: "Nước ngoài" }, { w: "北海道", f: "<ruby>北<rt>ほっ</rt></ruby><ruby>海<rt>かい</rt></ruby><ruby>道<rt>どう</rt></ruby>", m: "Hokkaido" }] },
+  { kanji: "池", hanViet: "TRÌ", meaningVi: "ao, hồ nhỏ", on: "チ", kun: "いけ", jlpt: "N4", strokes: 6, components: ["氵", "也"], examples: [{ w: "電池", f: "<ruby>電<rt>でん</rt></ruby><ruby>池<rt>ち</rt></ruby>", m: "Pin" }, { w: "貯水池", f: "<ruby>貯<rt>ちょ</rt></ruby><ruby>水<rt>すい</rt></ruby><ruby>池<rt>ち</rt></ruby>", m: "Hồ chứa nước" }] },
+  { kanji: "活", hanViet: "HOẠT", meaningVi: "sinh hoạt, linh hoạt", on: "カツ", kun: "い.きる", jlpt: "N4", strokes: 9, components: ["氵", "舌"], examples: [{ w: "生活", f: "<ruby>生<rt>せい</rt></ruby><ruby>活<rt>かつ</rt></ruby>", m: "Sinh hoạt, đời sống" }, { w: "活動", f: "<ruby>活<rt>かつ</rt></ruby><ruby>動<rt>どう</rt></ruby>", m: "Hoạt động" }] },
+  { kanji: "話", hanViet: "THOẠI", meaningVi: "nói chuyện, câu chuyện", on: "ワ", kun: "はな.す・はなし", jlpt: "N5", strokes: 13, components: ["言", "舌"], examples: [{ w: "電話", f: "<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>", m: "Điện thoại" }, { w: "会話", f: "<ruby>会<rt>かい</rt></ruby><ruby>話<rt>わ</rt></ruby>", m: "Hội thoại" }] },
+  { kanji: "法", hanViet: "PHÁP", meaningVi: "phương pháp, pháp luật", on: "ホウ", kun: "", jlpt: "N3", strokes: 8, components: ["氵", "去"], examples: [{ w: "方法", f: "<ruby>方<rt>ほう</rt></ruby><ruby>法<rt>ほう</rt></ruby>", m: "Phương pháp" }, { w: "法律", f: "<ruby>法<rt>ほう</rt></ruby><ruby>律<rt>りつ</rt></ruby>", m: "Pháp luật" }] },
+  { kanji: "演", hanViet: "DIỄN", meaningVi: "biểu diễn, diễn thuyết", on: "エン", kun: "", jlpt: "N3", strokes: 14, components: ["氵", "寅"], examples: [{ w: "演奏", f: "<ruby>演<rt>えん</rt></ruby><ruby>奏<rt>そう</rt></ruby>", m: "Biểu diễn nhạc" }, { w: "講演", f: "<ruby>講<rt>こう</rt></ruby><ruby>演<rt>えん</rt></ruby>", m: "Diễn thuyết" }] },
+  { kanji: "温", hanViet: "ÔN", meaningVi: "ấm áp, ôn hòa", on: "オン", kun: "あたた.かい", jlpt: "N3", strokes: 12, components: ["氵", "日", "皿"], examples: [{ w: "温泉", f: "<ruby>温<rt>おん</rt></ruby><ruby>泉<rt>せん</rt></ruby>", m: "Suối nước nóng" }, { w: "温度", f: "<ruby>温<rt>おん</rt></ruby><ruby>度<rt>ど</rt></ruby>", m: "Nhiệt độ" }] },
+
+  // --- NHÓM TÂM (心 / 忄) & THỦ (手 / 扌) ---
+  { kanji: "心", hanViet: "TÂM", meaningVi: "trái tim, tấm lòng", on: "シン", kun: "こころ", jlpt: "N4", strokes: 4, components: ["心"], examples: [{ w: "安心", f: "<ruby>安<rt>あん</rt></ruby><ruby>心<rt>しん</rt></ruby>", m: "An tâm" }, { w: "中心", f: "<ruby>中<rt>ちゅう</rt></ruby><ruby>心<rt>しん</rt></ruby>", m: "Trung tâm" }] },
+  { kanji: "思", hanViet: "TƯ", meaningVi: "suy nghĩ", on: "シ", kun: "おも.う", jlpt: "N4", strokes: 9, components: ["心", "田"], examples: [{ w: "思う", f: "<ruby>思<rt>おも</rt></ruby>う", m: "Nghĩ rằng" }, { w: "不思議", f: "<ruby>不<rt>ふ</rt></ruby><ruby>思<rt>し</rt></ruby><ruby>議<rt>ぎ</rt></ruby>", m: "Kỳ lạ, bí ẩn" }] },
+  { kanji: "感", hanViet: "CẢM", meaningVi: "cảm giác, cảm động", on: "カン", kun: "", jlpt: "N3", strokes: 13, components: ["心", "咸"], examples: [{ w: "感謝", f: "<ruby>感<rt>かん</rt></ruby><ruby>謝<rt>しゃ</rt></ruby>", m: "Cảm tạ" }, { w: "感覚", f: "<ruby>感<rt>かん</rt></ruby><ruby>覚<rt>かく</rt></ruby>", m: "Cảm giác" }] },
+  { kanji: "悲", hanViet: "BI", meaningVi: "đau buồn", on: "ヒ", kun: "かな.しい", jlpt: "N3", strokes: 12, components: ["心", "非"], examples: [{ w: "悲しい", f: "<ruby>悲<rt>かな</rt></ruby>しい", m: "Buồn bã" }, { w: "悲劇", f: "<ruby>悲<rt>ひ</rt></ruby><ruby>劇<rt>げき</rt></ruby>", m: "Bi kịch" }] },
+  { kanji: "性", hanViet: "TÍNH", meaningVi: "tính cách, giới tính", on: "セイ・ショウ", kun: "", jlpt: "N3", strokes: 8, components: ["忄", "生"], examples: [{ w: "性格", f: "<ruby>性<rt>せい</rt></ruby><ruby>格<rt>かく</rt></ruby>", m: "Tính cách" }, { w: "女性", f: "<ruby>女<rt>じょ</rt></ruby><ruby>性<rt>せい</rt></ruby>", m: "Phụ nữ" }] },
+  { kanji: "手", hanViet: "THỦ", meaningVi: "bàn tay", on: "シュ", kun: "て", jlpt: "N5", strokes: 4, components: ["手"], examples: [{ w: "手紙", f: "<ruby>手<rt>て</rt></ruby><ruby>紙<rt>がみ</rt></ruby>", m: "Bức thư" }, { w: "上手", f: "<ruby>上<rt>じょう</rt></ruby><ruby>手<rt>ず</rt></ruby>", m: "Giỏi, khéo" }] },
+  { kanji: "指", hanViet: "CHỈ", meaningVi: "ngón tay, chỉ dẫn", on: "シ", kun: "ゆび・さ.す", jlpt: "N3", strokes: 9, components: ["扌", "旨"], examples: [{ w: "指輪", f: "<ruby>指<rt>ゆび</rt></ruby><ruby>輪<rt>わ</rt></ruby>", m: "Nhẫn" }, { w: "指示", f: "<ruby>指<rt>し</rt></ruby><ruby>示<rt>じ</rt></ruby>", m: "Chỉ thị" }] },
+  { kanji: "接", hanViet: "TIẾP", meaningVi: "tiếp xúc, đón tiếp", on: "セツ", kun: "つ.ぐ", jlpt: "N2", strokes: 11, components: ["扌", "妾"], examples: [{ w: "直接", f: "<ruby>直<rt>ちょく</rt></ruby><ruby>接<rt>せつ</rt></ruby>", m: "Trực tiếp" }, { w: "面接", f: "<ruby>面<rt>めん</rt></ruby><ruby>接<rt>せつ</rt></ruby>", m: "Phỏng vấn" }] },
+  { kanji: "採", hanViet: "THẢI", meaningVi: "hái, tuyển dụng", on: "サイ", kun: "と.る", jlpt: "N2", strokes: 11, components: ["扌", "采"], examples: [{ w: "採用", f: "<ruby>採<rt>さい</rt></ruby><ruby>用<rt>よう</rt></ruby>", m: "Tuyển dụng" }, { w: "採取", f: "<ruby>採<rt>さい</rt></ruby><ruby>取<rt>しゅ</rt></ruby>", m: "Thu thập mẫu" }] },
+  { kanji: "換", hanViet: "HOÁN", meaningVi: "trao đổi, thay thế", on: "カン", kun: "か.える", jlpt: "N2", strokes: 12, components: ["扌", "奐"], examples: [{ w: "交換", f: "<ruby>交<rt>こう</rt></ruby><ruby>換<rt>かん</rt></ruby>", m: "Trao đổi" }, { w: "換気", f: "<ruby>換<rt>かん</rt></ruby><ruby>気<rt>き</rt></ruby>", m: "Thông gió" }] },
+
+  // --- NHÓM NGÔN (言) & ĐIỀN (田) ---
+  { kanji: "言", hanViet: "NGÔN", meaningVi: "lời nói, ngôn từ", on: "ゲン・ゴン", kun: "い.う・こと", jlpt: "N4", strokes: 7, components: ["言"], examples: [{ w: "言葉", f: "<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>", m: "Từ ngữ" }, { w: "言語", f: "<ruby>言<rt>げん</rt></ruby><ruby>語<rt>ご</rt></ruby>", m: "Ngôn ngữ" }] },
+  { kanji: "語", hanViet: "NGỮ", meaningVi: "ngôn ngữ, kể lại", on: "ゴ", kun: "かた.る", jlpt: "N5", strokes: 14, components: ["言", "吾"], examples: [{ w: "日本語", f: "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby>", m: "Tiếng Nhật" }, { w: "物語", f: "<ruby>物<rt>もの</rt></ruby><ruby>語<rt>がたり</rt></ruby>", m: "Câu chuyện" }] },
+  { kanji: "計", hanViet: "KẾ", meaningVi: "đo lường, kế hoạch", on: "ケイ", kun: "はか.る", jlpt: "N4", strokes: 9, components: ["言", "十"], examples: [{ w: "計画", f: "<ruby>計<rt>けい</rt></ruby><ruby>画<rt>かく</rt></ruby>", m: "Kế hoạch" }, { w: "計算", f: "<ruby>計<rt>けい</rt></ruby><ruby>算<rt>さん</rt></ruby>", m: "Tính toán" }] },
+  { kanji: "記", hanViet: "KÝ", meaningVi: "ghi chép, ký sự", on: "キ", kun: "しる.す", jlpt: "N3", strokes: 10, components: ["言", "己"], examples: [{ w: "日記", f: "<ruby>日<rt>にっ</rt></ruby><ruby>記<rt>き</rt></ruby>", m: "Nhật ký" }, { w: "記事", f: "<ruby>記<rt>き</rt></ruby><ruby>事<rt>じ</rt></ruby>", m: "Bài báo" }] },
+  { kanji: "調", hanViet: "ĐIỀU", meaningVi: "điều tra, điều chỉnh", on: "チョウ", kun: "しら.べる", jlpt: "N3", strokes: 15, components: ["言", "周"], examples: [{ w: "調べる", f: "<ruby>調<rt>しら</rt></ruby>べる", m: "Tra cứu, điều tra" }, { w: "体調", f: "<ruby>体<rt>たい</rt></ruby><ruby>調<rt>ちょう</rt></ruby>", m: "Tình trạng sức khỏe" }] },
+  { kanji: "議", hanViet: "NGHỊ", meaningVi: "bàn bạc, nghị luận", on: "ギ", kun: "", jlpt: "N3", strokes: 20, components: ["言", "義"], examples: [{ w: "会議", f: "<ruby>会<rt>かい</rt></ruby><ruby>議<rt>ぎ</rt></ruby>", m: "Cuộc họp" }, { w: "不思議", f: "<ruby>不<rt>ふ</rt></ruby><ruby>思<rt>し</rt></ruby><ruby>議<rt>ぎ</rt></ruby>", m: "Kỳ diệu" }] },
+  { kanji: "田", hanViet: "ĐIỀN", meaningVi: "ruộng đồng", on: "デン", kun: "た", jlpt: "N5", strokes: 5, components: ["田"], examples: [{ w: "田んぼ", f: "<ruby>田<rt>たん</rt></ruby>んぼ", m: "Ruộng lúa" }, { w: "水田", f: "<ruby>水<rt>すい</rt></ruby><ruby>田<rt>でん</rt></ruby>", m: "Ruộng nước" }] },
+  { kanji: "男", hanViet: "NAM", meaningVi: "đàn ông, con trai", on: "ダン・ナン", kun: "おとこ", jlpt: "N5", strokes: 7, components: ["田", "力"], examples: [{ w: "男性", f: "<ruby>男<rt>だん</rt></ruby><ruby>性<rt>せい</rt></ruby>", m: "Nam giới" }, { w: "男の子", f: "<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>", m: "Bé trai" }] },
+  { kanji: "町", hanViet: "ĐINH", meaningVi: "khu phố, thị trấn", on: "チョウ", kun: "まち", jlpt: "N4", strokes: 7, components: ["田", "丁"], examples: [{ w: "町", f: "<ruby>町<rt>まち</rt></ruby>", m: "Thị trấn" }, { w: "下町", f: "<ruby>下<rt>した</rt></ruby><ruby>町<rt>まち</rt></ruby>", m: "Khu phố cổ" }] },
+  { kanji: "界", hanViet: "GIỚI", meaningVi: "thế giới, ranh giới", on: "カイ", kun: "", jlpt: "N4", strokes: 9, components: ["田", "介"], examples: [{ w: "世界", f: "<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby>", m: "Thế giới" }, { w: "限界", f: "<ruby>限<rt>げん</rt></ruby><ruby>界<rt>かい</rt></ruby>", m: "Giới hạn" }] },
+  { kanji: "留", hanViet: "LƯU", meaningVi: "lưu lại, du học", on: "リュウ・ル", kun: "と.める", jlpt: "N3", strokes: 10, components: ["田", "卯", "刀"], examples: [{ w: "留学", f: "<ruby>留<rt>りゅう</rt></ruby><ruby>学<rt>がく</rt></ruby>", m: "Du học" }, { w: "留守", f: "<ruby>留<rt>る</rt></ruby><ruby>守<rt>す</rt></ruby>", m: "Vắng nhà" }] },
+  { kanji: "番", hanViet: "PHIÊN", meaningVi: "số thứ tự, lượt", on: "バン", kun: "", jlpt: "N3", strokes: 12, components: ["田", "釆"], examples: [{ w: "番号", f: "<ruby>番<rt>ばん</rt></ruby><ruby>号<rt>ごう</rt></ruby>", m: "Số hiệu" }, { w: "一番", f: "<ruby>一<rt>いち</rt></ruby><ruby>番<rt>ばん</rt></ruby>", m: "Số một, nhất" }] },
+  { kanji: "審", hanViet: "THẨM", meaningVi: "thẩm định, xét xử", on: "シン", kun: "", jlpt: "N1", strokes: 15, components: ["番", "宀"], examples: [{ w: "審査", f: "<ruby>審<rt>しん</rt></ruby><ruby>査<rt>さ</rt></ruby>", m: "Thẩm tra, xét duyệt" }, { w: "審判", f: "<ruby>審<rt>しん</rt></ruby><ruby>判<rt>ぱん</rt></ruby>", m: "Trọng tài" }] },
+
+  // --- NHÓM NỮ (女), TỬ (子), HỌC (学) ---
+  { kanji: "女", hanViet: "NỮ", meaningVi: "phụ nữ, con gái", on: "ジョ・ニョ", kun: "おんな", jlpt: "N5", strokes: 3, components: ["女"], examples: [{ w: "女の子", f: "<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>", m: "Bé gái" }, { w: "彼女", f: "<ruby>彼<rt>かの</rt></ruby><ruby>女<rt>じょ</rt></ruby>", m: "Cô ấy, bạn gái" }] },
+  { kanji: "子", hanViet: "TỬ", meaningVi: "con cái, trẻ nhỏ", on: "シ・ス", kun: "こ", jlpt: "N5", strokes: 3, components: ["子"], examples: [{ w: "子供", f: "<ruby>子<rt>こ</rt></ruby><ruby>供<rt>ども</rt></ruby>", m: "Trẻ em" }, { w: "電子", f: "<ruby>電<rt>でん</rt></ruby><ruby>子<rt>し</rt></ruby>", m: "Điện tử" }] },
+  { kanji: "好", hanViet: "HẢO", meaningVi: "yêu thích, tốt đẹp", on: "コウ", kun: "す.き・この.む", jlpt: "N4", strokes: 6, components: ["女", "子"], examples: [{ w: "好き", f: "<ruby>好<rt>す</rt></ruby>き", m: "Thích" }, { w: "好奇心", f: "<ruby>好<rt>こう</rt></ruby><ruby>奇<rt>き</rt></ruby><ruby>心<rt>しん</rt></ruby>", m: "Tính tò mò" }] },
+  { kanji: "安", hanViet: "AN", meaningVi: "an toàn, rẻ", on: "アン", kun: "やす.い", jlpt: "N5", strokes: 6, components: ["女", "宀"], examples: [{ w: "安い", f: "<ruby>安<rt>やす</rt></ruby>い", m: "Rẻ" }, { w: "安全", f: "<ruby>安<rt>あん</rt></ruby><ruby>全<rt>ぜん</rt></ruby>", m: "An toàn" }] },
+  { kanji: "案", hanViet: "ÁN", meaningVi: "phương án, đề án", on: "アン", kun: "", jlpt: "N3", strokes: 10, components: ["安", "木"], examples: [{ w: "案内", f: "<ruby>案<rt>あん</rt></ruby><ruby>内<rt>ない</rt></ruby>", m: "Hướng dẫn" }, { w: "提案", f: "<ruby>提<rt>てい</rt></ruby><ruby>案<rt>あん</rt></ruby>", m: "Đề xuất" }] },
+  { kanji: "字", hanViet: "TỰ", meaningVi: "chữ viết", on: "ジ", kun: "あざ", jlpt: "N4", strokes: 6, components: ["子", "宀"], examples: [{ w: "漢字", f: "<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>", m: "Chữ Hán" }, { w: "文字", f: "<ruby>文<rt>も</rt></ruby><ruby>字<rt>じ</rt></ruby>", m: "Chữ viết" }] },
+  { kanji: "学", hanViet: "HỌC", meaningVi: "học tập, khoa học", on: "ガク", kun: "まな.ぶ", jlpt: "N5", strokes: 8, components: ["子", "冖", "⺌"], examples: [{ w: "学生", f: "<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>", m: "Học sinh, sinh viên" }, { w: "大学", f: "<ruby>大<rt>だい</rt></ruby><ruby>学<rt>がく</rt></ruby>", m: "Đại học" }] },
+  { kanji: "覚", hanViet: "GIÁC", meaningVi: "cảm giác, ghi nhớ", on: "カク", kun: "おぼ.える", jlpt: "N3", strokes: 12, components: ["見", "冖", "⺌"], examples: [{ w: "覚える", f: "<ruby>覚<rt>おぼ</rt></ruby>える", m: "Nhớ" }, { w: "感覚", f: "<ruby>感<rt>かん</rt></ruby><ruby>覚<rt>かく</rt></ruby>", m: "Cảm giác" }] }
+];
+
+// ======================== STATE & INDEX INITIALIZATION ========================
+const COMPONENT_META = {};
+const RADICAL_VARIANTS = {}; // mainChar -> [all chars in group]
+const CHAR_TO_CANONICAL = {}; // variant -> mainChar
+
+KANGXI_RAW.forEach(([id, char, vars, strokes, hanViet, nameVi, meaningVi]) => {
+  const varList = [char, ...Array.from(vars || "")].filter(Boolean);
+  RADICAL_VARIANTS[char] = varList;
+  varList.forEach(v => {
+    CHAR_TO_CANONICAL[v] = char;
+    if (!COMPONENT_META[v]) {
+      COMPONENT_META[v] = {
+        char: v,
+        hanViet,
+        nameVi: v === char ? nameVi : `${nameVi} (biến thể ${v})`,
+        meaningVi,
+        strokes,
+        kangxiId: id,
+        isKangxi: v === char
+      };
+    }
+  });
+});
+
+Object.entries(EXTRA_RAW).forEach(([char, info]) => {
+  if (!COMPONENT_META[char]) {
+    COMPONENT_META[char] = { char, ...info, isKangxi: false };
+  }
+});
+
+const KANJI_MAP = {};
+KANJI_DB.forEach(k => {
+  KANJI_MAP[k.kanji] = k;
+  if (!COMPONENT_META[k.kanji]) {
+    COMPONENT_META[k.kanji] = {
+      char: k.kanji,
+      hanViet: k.hanViet,
+      nameVi: `Chữ ${k.hanViet}`,
+      meaningVi: k.meaningVi,
+      strokes: k.strokes,
+      isKangxi: false
+    };
+  }
+});
+
+function getCharMeta(ch) {
+  if (KANJI_MAP[ch]) {
+    const k = KANJI_MAP[ch];
+    return { char: ch, hanViet: k.hanViet, meaningVi: k.meaningVi, nameVi: `Kanji ${k.hanViet}`, strokes: k.strokes, jlpt: k.jlpt };
+  }
+  if (COMPONENT_META[ch]) return COMPONENT_META[ch];
+  return { char: ch, hanViet: "BỘ", meaningVi: "thành phần cấu tạo", nameVi: `Thành phần ${ch}`, strokes: "?" };
+}
+
+// ======================== KANJI TREE GRAPH ENGINE ========================
+function matchesComponent(compChar, targetChar, includeVariants) {
+  if (compChar === targetChar) return true;
+  if (!includeVariants) return false;
+  const canonA = CHAR_TO_CANONICAL[compChar] || compChar;
+  const canonB = CHAR_TO_CANONICAL[targetChar] || targetChar;
+  return canonA === canonB;
+}
+
+function buildKanjiTree(rootChar, options = {}) {
+  const { maxDepth = 3, jlptFilter = "ALL", includeVariants = true } = options;
+  const visited = new Set([rootChar]);
+
+  function passJlpt(k) {
+    if (!k || jlptFilter === "ALL") return true;
+    if (jlptFilter === "N5-N4") return k.jlpt === "N5" || k.jlpt === "N4";
+    if (jlptFilter === "N5-N3") return ["N5", "N4", "N3"].includes(k.jlpt);
+    return true;
+  }
+
+  function expandNode(currentChar, depth, ancestorSet) {
+    const meta = getCharMeta(currentChar);
+    const node = {
+      id: `${currentChar}@${depth}`,
+      char: currentChar,
+      meta,
+      kanjiObj: KANJI_MAP[currentChar] || null,
+      depth,
+      children: []
+    };
+
+    if (depth >= maxDepth) return node;
+
+    // Find all Kanji that directly contain `currentChar` (and aren't equal to `currentChar`)
+    const directChildren = KANJI_DB.filter(k => {
+      if (k.kanji === currentChar) return false;
+      if (ancestorSet.has(k.kanji)) return false;
+      if (!passJlpt(k)) return false;
+      return k.components.some(c => matchesComponent(c, currentChar, includeVariants));
+    });
+
+    // Sort children by stroke count then JLPT
+    const jlptRank = { N5: 1, N4: 2, N3: 3, N2: 4, N1: 5 };
+    directChildren.sort((a, b) => (jlptRank[a.jlpt] || 9) - (jlptRank[b.jlpt] || 9) || a.strokes - b.strokes);
+
+    for (const childKanji of directChildren) {
+      // Calculate the "added elements" on the connecting edge
+      let removedOne = false;
+      const addedElements = [];
+      for (const comp of childKanji.components) {
+        if (!removedOne && matchesComponent(comp, currentChar, includeVariants)) {
+          removedOne = true;
+        } else {
+          addedElements.push(comp);
+        }
+      }
+
+      const nextAncestors = new Set(ancestorSet);
+      nextAncestors.add(childKanji.kanji);
+
+      const childTree = expandNode(childKanji.kanji, depth + 1, nextAncestors);
+      childTree.edgeAdded = addedElements.length ? addedElements : [currentChar];
+      childTree.parentChar = currentChar;
+      node.children.push(childTree);
+    }
+
+    return node;
+  }
+
+  return expandNode(rootChar, 0, visited);
+}
+
+// Compute (x, y) coordinates for SVG Horizontal Tree
+function computeTreeLayout(rootNode, collapsedIds) {
+  const NODE_W = 164;
+  const NODE_H = 74;
+  const COL_GAP = 148;
+  const ROW_GAP = 16;
+
+  const nodes = [];
+  const edges = [];
+  let maxDepthFound = 0;
+
+  function measureAndPlace(node, topY) {
+    maxDepthFound = Math.max(maxDepthFound, node.depth);
+    const isCollapsed = collapsedIds.has(node.id);
+    const visibleChildren = isCollapsed ? [] : node.children;
+
+    const x = 32 + node.depth * (NODE_W + COL_GAP);
+
+    if (visibleChildren.length === 0) {
+      const y = topY;
+      const placed = { ...node, x, y, w: NODE_W, h: NODE_H, isCollapsed };
+      nodes.push(placed);
+      return { placed, height: NODE_H + ROW_GAP };
+    }
+
+    let cursorY = topY;
+    const childPlacements = [];
+    for (const ch of visibleChildren) {
+      const res = measureAndPlace(ch, cursorY);
+      childPlacements.push(res.placed);
+      cursorY += res.height;
+    }
+
+    const totalHeight = cursorY - topY;
+    const firstChild = childPlacements[0];
+    const lastChild = childPlacements[childPlacements.length - 1];
+    const y = (firstChild.y + lastChild.y) / 2;
+
+    const placed = { ...node, x, y, w: NODE_W, h: NODE_H, isCollapsed };
+    nodes.push(placed);
+
+    for (const cp of childPlacements) {
+      edges.push({
+        from: placed,
+        to: cp,
+        added: cp.edgeAdded || []
+      });
+    }
+
+    return { placed, height: totalHeight };
+  }
+
+  const result = measureAndPlace(rootNode, 32);
+  const width = 64 + (maxDepthFound + 1) * NODE_W + maxDepthFound * COL_GAP;
+  const height = Math.max(360, result.height + 48);
+
+  return { nodes, edges, width, height, NODE_W, NODE_H };
+}
+
+// ======================== APPLICATION STATE ========================
+const DEFAULT_SRS = [
+  { kanji: "時", interval: 0, reps: 0, due: Date.now() },
+  { kanji: "想", interval: 0, reps: 0, due: Date.now() },
+  { kanji: "清", interval: 0, reps: 0, due: Date.now() },
+  { kanji: "個", interval: 0, reps: 0, due: Date.now() },
+  { kanji: "間", interval: 0, reps: 0, due: Date.now() }
+];
+
+function loadSRS() {
+  try {
+    const raw = localStorage.getItem("ks_srs_v1");
+    if (raw) return JSON.parse(raw);
+  } catch (e) {}
+  return DEFAULT_SRS;
+}
+
+const state = {
+  activeTab: "tree", // "tree" | "dict" | "radicals" | "srs"
+  // Kanji Tree state
+  treeRoot: "土",
+  treeSearch: "",
+  treeMaxDepth: 3,
+  treeJlpt: "ALL",
+  treeIncludeVariants: true,
+  treeLayoutMode: "svg", // "svg" | "tier"
+  treeZoom: 1,
+  treeSelectedChar: "時",
+  treeCollapsed: new Set(),
+  // Dictionary state
+  dictSearch: "",
+  dictJlpt: "ALL",
+  dictRadicalFilter: "",
+  selectedKanjiModal: null,
+  // Radicals state
+  radSearch: "",
+  radStrokeFilter: "ALL",
+  // SRS state
+  srsDeck: loadSRS(),
+  srsIndex: 0,
+  srsFlipped: false,
+  toast: null
+};
+
+function saveSRS() {
+  try {
+    localStorage.setItem("ks_srs_v1", JSON.stringify(state.srsDeck));
+  } catch (e) {}
+}
+
+function showToast(msg) {
+  state.toast = msg;
+  render();
+  clearTimeout(window._ksToastTimer);
+  window._ksToastTimer = setTimeout(() => {
+    state.toast = null;
+    render();
+  }, 2600);
+}
+
+function addToSRS(kanjiChar) {
+  if (!KANJI_MAP[kanjiChar]) {
+    showToast(`"${kanjiChar}" là bộ thủ cơ bản — hãy chọn một chữ Kanji để thêm vào Flashcard!`);
+    return;
+  }
+  const exists = state.srsDeck.find(c => c.kanji === kanjiChar);
+  if (exists) {
+    showToast(`Chữ「${kanjiChar}」đã có sẵn trong bộ Flashcard SRS.`);
+    return;
+  }
+  state.srsDeck.unshift({ kanji: kanjiChar, interval: 0, reps: 0, due: Date.now() });
+  saveSRS();
+  showToast(`Đã thêm「${kanjiChar} · ${KANJI_MAP[kanjiChar].hanViet}」vào Flashcard SRS!`);
+}
+
+// Find path from root to selectedChar inside current tree
+function findPathInTree(node, targetChar) {
+  if (node.char === targetChar) return [node];
+  for (const ch of node.children) {
+    const sub = findPathInTree(ch, targetChar);
+    if (sub) return [node, ...sub];
+  }
+  return null;
+}
+
+// ======================== RENDERERS ========================
+function renderHeader() {
+  const tabs = [
+    { id: "tree", label: "Sơ đồ cây Kanji", badge: "Mới" },
+    { id: "dict", label: "Từ điển Hán Tự", count: KANJI_DB.length },
+    { id: "radicals", label: "214 Bộ Thủ", count: 214 },
+    { id: "srs", label: "Flashcard SRS", count: state.srsDeck.length }
+  ];
+
+  return `
+    <header class="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur border-b border-[#E7E5DF]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 cursor-pointer" onclick="setTab('tree')">
+          <div class="w-10 h-10 rounded-xl bg-[#DC2626] text-white flex items-center justify-center font-jp-serif font-black text-xl shadow-sm">
+            漢
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-extrabold text-base sm:text-lg tracking-tight text-[#1C1917]">Kanji Studio</span>
+              <span class="hidden sm:inline-block text-[11px] font-semibold px-2 py-0.5 rounded-full bg-red-50 text-[#DC2626] border border-red-200">Hán Việt · Bộ Thủ · Cây Kanji</span>
+            </div>
+            <p class="text-xs text-[#78716C] hidden md:block">Học chữ Hán theo cấu trúc chiết tự &amp; sơ đồ phả hệ</p>
+          </div>
+        </div>
+
+        <nav class="flex items-center gap-1 sm:gap-1.5 bg-[#F2F0EA] p-1 rounded-xl border border-[#E7E5DF] overflow-x-auto">
+          ${tabs.map(t => {
+            const active = state.activeTab === t.id;
+            return `
+              <button
+                onclick="setTab('${t.id}')"
+                class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 ${
+                  active
+                    ? "bg-white text-[#1C1917] shadow-sm border border-[#E7E5DF]"
+                    : "text-[#57534E] hover:text-[#1C1917]"
+                }"
+              >
+                <span>${t.label}</span>
+                ${t.badge ? `<span class="text-[10px] font-bold px-1.5 py-0.2 rounded bg-[#DC2626] text-white">${t.badge}</span>` : ""}
+                ${t.count !== undefined ? `<span class="text-[11px] font-medium px-1.5 py-0.2 rounded-full ${active ? "bg-stone-100 text-stone-700" : "text-stone-500"}">${t.count}</span>` : ""}
+              </button>
+            `;
+          }).join("")}
+        </nav>
+      </div>
+    </header>
+  `;
+}
+
+function renderTreeTab() {
+  const quickRoots = [
+    { ch: "土", label: "Thổ" },
+    { ch: "木", label: "Mộc" },
+    { ch: "日", label: "Nhật" },
+    { ch: "口", label: "Khẩu" },
+    { ch: "人", label: "Nhân" },
+    { ch: "水", label: "Thủy" },
+    { ch: "心", label: "Tâm" },
+    { ch: "手", label: "Thủ" },
+    { ch: "言", label: "Ngôn" },
+    { ch: "門", label: "Môn" },
+    { ch: "田", label: "Điền" },
+    { ch: "青", label: "Thanh" },
+    { ch: "寺", label: "Tự" },
+    { ch: "古", label: "Cổ" },
+    { ch: "女", label: "Nữ" },
+    { ch: "子", label: "Tử" }
+  ];
+
+  const treeData = buildKanjiTree(state.treeRoot, {
+    maxDepth: state.treeMaxDepth,
+    jlptFilter: state.treeJlpt,
+    includeVariants: state.treeIncludeVariants
+  });
+
+  // Ensure selected node exists in current tree; otherwise pick first child or root
+  let pathToSelected = findPathInTree(treeData, state.treeSelectedChar);
+  if (!pathToSelected) {
+    state.treeSelectedChar = treeData.children[0]?.char || treeData.char;
+    pathToSelected = findPathInTree(treeData, state.treeSelectedChar) || [treeData];
+  }
+  const highlightedChars = new Set(pathToSelected.map(n => n.char));
+  const selectedNode = pathToSelected[pathToSelected.length - 1];
+  const selMeta = selectedNode.meta;
+  const selKanji = selectedNode.kanjiObj;
+
+  // Autocomplete candidates for root search
+  const q = state.treeSearch.trim().toLowerCase();
+  let searchMatches = [];
+  if (q) {
+    const seen = new Set();
+    const allCandidates = [
+      ...KANJI_DB.map(k => ({ ch: k.kanji, hv: k.hanViet, vi: k.meaningVi, tag: k.jlpt })),
+      ...KANGXI_RAW.map(r => ({ ch: r[1], hv: r[4], vi: r[6], tag: `Bộ #${r[0]}` }))
+    ];
+    for (const item of allCandidates) {
+      if (seen.has(item.ch)) continue;
+      if (
+        item.ch.includes(q) ||
+        item.hv.toLowerCase().includes(q) ||
+        item.vi.toLowerCase().includes(q)
+      ) {
+        seen.add(item.ch);
+        searchMatches.push(item);
+        if (searchMatches.length >= 10) break;
+      }
+    }
+  }
+
+  // Compute SVG layout
+  const layout = computeTreeLayout(treeData, state.treeCollapsed);
+
+  // Count total nodes in tree
+  function countTreeNodes(n) {
+    return 1 + n.children.reduce((acc, c) => acc + countTreeNodes(c), 0);
+  }
+  const totalNodes = countTreeNodes(treeData);
+
+  return `
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-5 animate-fade">
+      <!-- Control Header Card -->
+      <div class="card-washi rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md bg-red-50 text-[#DC2626] border border-red-200 text-xs font-bold uppercase tracking-wider">Sơ đồ phả hệ chiết tự</span>
+              <span class="text-xs text-[#78716C]">Tìm thấy <strong>${totalNodes}</strong> nút liên kết từ gốc <strong>「${state.treeRoot}」</strong></span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-extrabold text-[#1C1917] mt-1">
+              Sơ đồ cây Kanji: Bộ gốc <span class="font-jp-serif text-[#DC2626]">「${state.treeRoot}」</span> (${getCharMeta(state.treeRoot).hanViet} · ${getCharMeta(state.treeRoot).meaningVi})
+            </h1>
+          </div>
+
+          <!-- Search & Root Picker -->
+          <div class="relative w-full lg:w-80">
+            <input
+              type="text"
+              value="${escapeHtml(state.treeSearch)}"
+              oninput="onTreeSearchInput(this.value)"
+              placeholder="Nhập bộ thủ, Kanji, Hán Việt (vd: mộc, tự, 時)..."
+              class="w-full pl-9 pr-8 py-2.5 text-sm rounded-xl border border-[#D6D3CD] bg-[#FAF9F6] focus:bg-white focus:outline-none focus:border-[#DC2626]"
+            />
+            <span class="absolute left-3 top-2.5 text-stone-400 text-sm">🔍</span>
+            ${state.treeSearch ? `<button onclick="onTreeSearchInput('')" class="absolute right-2.5 top-2.5 text-xs text-stone-400 hover:text-stone-700">✕</button>` : ""}
+
+            ${searchMatches.length > 0 ? `
+              <div class="absolute left-0 right-0 mt-1.5 bg-white border border-[#E7E5DF] rounded-xl shadow-xl z-20 max-h-64 overflow-y-auto divide-y divide-stone-100">
+                ${searchMatches.map(m => `
+                  <button
+                    onclick="setTreeRoot('${m.ch}')"
+                    class="w-full px-3.5 py-2 text-left hover:bg-red-50/60 flex items-center justify-between gap-2 transition"
+                  >
+                    <div class="flex items-center gap-2.5">
+                      <span class="font-jp-serif text-xl font-bold text-[#1C1917] w-7 text-center">${m.ch}</span>
+                      <div>
+                        <div class="text-xs font-bold text-[#DC2626]">${m.hv}</div>
+                        <div class="text-xs text-stone-600">${m.vi}</div>
+                      </div>
+                    </div>
+                    <span class="text-[11px] px-2 py-0.5 rounded bg-stone-100 text-stone-600 font-semibold">${m.tag}</span>
+                  </button>
+                `).join("")}
+              </div>
+            ` : ""}
+          </div>
+        </div>
+
+        <!-- Quick Root Chips -->
+        <div class="flex items-center gap-1.5 flex-wrap pt-1 border-t border-stone-100">
+          <span class="text-xs font-semibold text-[#78716C] mr-1">Gốc phổ biến:</span>
+          ${quickRoots.map(r => {
+            const active = state.treeRoot === r.ch;
+            return `
+              <button
+                onclick="setTreeRoot('${r.ch}')"
+                class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition flex items-center gap-1 ${
+                  active
+                    ? "bg-[#DC2626] text-white border-[#DC2626] shadow-sm"
+                    : "bg-[#FAF9F6] text-[#1C1917] border-[#E7E5DF] hover:border-red-300 hover:bg-red-50/40"
+                }"
+              >
+                <span class="font-jp-serif text-sm font-bold">${r.ch}</span>
+                <span>${r.label}</span>
+              </button>
+            `;
+          }).join("")}
+        </div>
+
+        <!-- Filter & Display Toolbar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-stone-100 text-xs">
+          <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+            <label class="flex items-center gap-1.5 font-semibold text-stone-700">
+              <span>Độ sâu:</span>
+              <select onchange="setTreeDepth(Number(this.value))" class="px-2.5 py-1.5 rounded-lg border border-[#D6D3CD] bg-white font-semibold">
+                <option value="2" ${state.treeMaxDepth === 2 ? "selected" : ""}>2 tầng</option>
+                <option value="3" ${state.treeMaxDepth === 3 ? "selected" : ""}>3 tầng</option>
+                <option value="4" ${state.treeMaxDepth === 4 ? "selected" : ""}>4 tầng</option>
+              </select>
+            </label>
+
+            <label class="flex items-center gap-1.5 font-semibold text-stone-700">
+              <span>Cấp độ JLPT:</span>
+              <select onchange="setTreeJlpt(this.value)" class="px-2.5 py-1.5 rounded-lg border border-[#D6D3CD] bg-white font-semibold">
+                <option value="ALL" ${state.treeJlpt === "ALL" ? "selected" : ""}>Tất cả (N5–N1)</option>
+                <option value="N5-N4" ${state.treeJlpt === "N5-N4" ? "selected" : ""}>Cơ bản (N5–N4)</option>
+                <option value="N5-N3" ${state.treeJlpt === "N5-N3" ? "selected" : ""}>Trung cấp (N5–N3)</option>
+              </select>
+            </label>
+
+            <label class="inline-flex items-center gap-1.5 cursor-pointer select-none px-2.5 py-1.5 rounded-lg border border-[#E7E5DF] bg-[#FAF9F6]">
+              <input type="checkbox" ${state.treeIncludeVariants ? "checked" : ""} onchange="toggleTreeVariants()" class="accent-[#DC2626] rounded" />
+              <span class="font-semibold text-stone-700">Gộp biến thể bộ thủ (vd: 人 ↔ 亻, 水 ↔ 氵)</span>
+            </label>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <div class="inline-flex rounded-lg border border-[#E7E5DF] bg-[#FAF9F6] p-0.5">
+              <button onclick="setTreeLayout('svg')" class="px-2.5 py-1 rounded-md font-semibold ${state.treeLayoutMode === 'svg' ? 'bg-white shadow-sm text-[#1C1917]' : 'text-stone-500'}">Sơ đồ nhánh SVG</button>
+              <button onclick="setTreeLayout('tier')" class="px-2.5 py-1 rounded-md font-semibold ${state.treeLayoutMode === 'tier' ? 'bg-white shadow-sm text-[#1C1917]' : 'text-stone-500'}">Thẻ phân tầng</button>
+            </div>
+            ${state.treeLayoutMode === "svg" ? `
+              <button onclick="adjustTreeZoom(-0.1)" class="px-2 py-1 rounded-lg border border-[#E7E5DF] bg-white hover:bg-stone-50 font-bold" title="Thu nhỏ">−</button>
+              <span class="px-1.5 font-semibold text-stone-600">${Math.round(state.treeZoom * 100)}%</span>
+              <button onclick="adjustTreeZoom(0.1)" class="px-2 py-1 rounded-lg border border-[#E7E5DF] bg-white hover:bg-stone-50 font-bold" title="Phóng to">+</button>
+            ` : ""}
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Workspace: Tree Canvas + Formula Inspector -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Tree Canvas (8 cols on desktop) -->
+        <div class="lg:col-span-8 card-washi rounded-2xl overflow-hidden">
+          <div class="px-4 py-2.5 bg-white border-b border-[#E7E5DF] flex items-center justify-between text-xs text-[#57534E]">
+            <span>Nhấp vào một nút Kanji để xem chuỗi chiết tự · Bấm <strong>▾/▸</strong> để thu gọn/mở nhánh</span>
+            <span class="hidden sm:inline font-semibold text-[#DC2626]">Đường đỏ = Phả hệ đang chọn</span>
+          </div>
+
+          ${state.treeLayoutMode === "svg"
+            ? renderSvgTreeCanvas(layout, highlightedChars)
+            : renderTieredTreeCanvas(treeData, highlightedChars)}
+        </div>
+
+        <!-- Right Inspector: Derivation Path & Kanji Details (4 cols on desktop) -->
+        <div class="lg:col-span-4 space-y-4">
+          <!-- Step-by-step Derivation Breadcrumb -->
+          <div class="card-washi rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-xs font-extrabold uppercase tracking-wider text-[#78716C]">Chuỗi kết hợp chiết tự</h2>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-stone-100 text-stone-700">Tầng ${selectedNode.depth}</span>
+            </div>
+
+            <div class="space-y-2">
+              ${pathToSelected.map((step, idx) => {
+                const isLast = idx === pathToSelected.length - 1;
+                const addedList = step.edgeAdded || [];
+                return `
+                  ${idx > 0 ? `
+                    <div class="flex items-center gap-2 pl-4 text-xs text-[#DC2626] font-bold">
+                      <span>↓</span>
+                      <span class="px-2 py-0.5 rounded-md bg-red-50 border border-red-200">
+                        + ${addedList.map(el => `${el} (${getCharMeta(el).hanViet})`).join(" + ")}
+                      </span>
+                    </div>
+                  ` : ""}
+                  <div
+                    onclick="selectTreeNode('${step.char}')"
+                    class="p-2.5 rounded-xl border cursor-pointer transition flex items-center justify-between ${
+                      isLast
+                        ? "bg-red-50/70 border-[#DC2626]"
+                        : "bg-[#FAF9F6] border-[#E7E5DF] hover:border-stone-300"
+                    }"
+                  >
+                    <div class="flex items-center gap-3">
+                      <span class="font-jp-serif text-2xl font-black ${isLast ? "text-[#DC2626]" : "text-[#1C1917]"} w-8 text-center">${step.char}</span>
+                      <div>
+                        <div class="text-xs font-extrabold text-[#1C1917]">${step.meta.hanViet}</div>
+                        <div class="text-xs text-[#57534E]">${step.meta.meaningVi}</div>
+                      </div>
+                    </div>
+                    ${idx === 0
+                      ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-stone-200 text-stone-700">Gốc</span>`
+                      : `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white border border-stone-200 text-stone-600">Tầng ${idx}</span>`
+                    }
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+
+          <!-- Selected Kanji Detail Card -->
+          <div class="card-washi rounded-2xl p-4 sm:p-5 space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="kanji-square w-20 h-20 rounded-2xl border border-[#E7E5DF] flex items-center justify-center shrink-0">
+                <span class="font-jp-serif text-5xl font-black text-[#1C1917]">${selectedNode.char}</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="text-sm font-extrabold text-[#DC2626]">${selMeta.hanViet}</span>
+                  ${selKanji ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-stone-900 text-white">${selKanji.jlpt}</span>` : ""}
+                  <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-stone-100 text-stone-600">${selMeta.strokes} nét</span>
+                </div>
+                <p class="text-base font-bold text-[#1C1917] mt-1">${selMeta.meaningVi}</p>
+                ${selKanji ? `
+                  <div class="mt-2 space-y-0.5 text-xs text-[#57534E]">
+                    <div><span class="font-semibold text-stone-700">On:</span> <span class="font-jp">${selKanji.on || "—"}</span></div>
+                    <div><span class="font-semibold text-stone-700">Kun:</span> <span class="font-jp">${selKanji.kun || "—"}</span></div>
+                  </div>
+                ` : `
+                  <p class="text-xs text-[#78716C] mt-1">Bộ thủ gốc dùng để cấu tạo nên các chữ Kanji ở các tầng tiếp theo.</p>
+                `}
+              </div>
+            </div>
+
+            ${selKanji && selKanji.examples ? `
+              <div class="pt-3 border-t border-stone-100 space-y-2">
+                <div class="text-xs font-bold text-[#78716C] uppercase tracking-wider">Từ vựng tiêu biểu</div>
+                <div class="space-y-1.5">
+                  ${selKanji.examples.map(ex => `
+                    <div class="px-3 py-2 rounded-xl bg-[#FAF9F6] border border-[#E7E5DF] flex items-center justify-between gap-2">
+                      <span class="font-jp text-base font-bold text-[#1C1917]">${ex.f}</span>
+                      <span class="text-xs text-[#57534E] text-right">${ex.m}</span>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            ` : ""}
+
+            <!-- Action Buttons -->
+            <div class="grid grid-cols-2 gap-2 pt-2">
+              ${selectedNode.char !== state.treeRoot ? `
+                <button
+                  onclick="setTreeRoot('${selectedNode.char}')"
+                  class="col-span-2 px-3 py-2 rounded-xl bg-[#1C1917] hover:bg-stone-800 text-white text-xs font-bold transition flex items-center justify-center gap-1.5"
+                >
+                  <span>🌱 Đặt「${selectedNode.char}」làm gốc cây mới</span>
+                </button>
+              ` : ""}
+              ${selKanji ? `
+                <button
+                  onclick="openKanjiModal('${selectedNode.char}')"
+                  class="px-3 py-2 rounded-xl border border-[#D6D3CD] bg-white hover:bg-stone-50 text-xs font-bold text-[#1C1917] transition"
+                >
+                  Chi tiết từ điển
+                </button>
+                <button
+                  onclick="addToSRS('${selectedNode.char}')"
+                  class="px-3 py-2 rounded-xl bg-[#DC2626] hover:bg-red-700 text-white text-xs font-bold transition"
+                >
+                  + Flashcard SRS
+                </button>
+              ` : ""}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderSvgTreeCanvas(layout, highlightedChars) {
+  const { nodes, edges, width, height, NODE_W, NODE_H } = layout;
+  const z = state.treeZoom;
+
+  return `
+    <div class="tree-canvas-bg overflow-auto max-h-[640px] relative">
+      <div style="width: ${Math.round(width * z)}px; height: ${Math.round(height * z)}px; position: relative;">
+        <div style="width: ${width}px; height: ${height}px; transform: scale(${z}); transform-origin: 0 0; position: relative;">
+          <!-- SVG Connectors Layer -->
+          <svg width="${width}" height="${height}" class="absolute inset-0 pointer-events-none">
+            ${edges.map(edge => {
+              const x1 = edge.from.x + NODE_W;
+              const y1 = edge.from.y + NODE_H / 2;
+              const x2 = edge.to.x;
+              const y2 = edge.to.y + NODE_H / 2;
+              const cx1 = x1 + (x2 - x1) * 0.48;
+              const cx2 = x1 + (x2 - x1) * 0.52;
+              const isHighlighted = highlightedChars.has(edge.from.char) && highlightedChars.has(edge.to.char);
+
+              return `
+                <path
+                  d="M ${x1} ${y1} C ${cx1} ${y1}, ${cx2} ${y2}, ${x2} ${y2}"
+                  fill="none"
+                  stroke="${isHighlighted ? "#DC2626" : "#CFCBC2"}"
+                  stroke-width="${isHighlighted ? "2.6" : "1.6"}"
+                />
+                <circle cx="${x2}" cy="${y2}" r="3.5" fill="${isHighlighted ? "#DC2626" : "#A8A29E"}" />
+              `;
+            }).join("")}
+          </svg>
+
+          <!-- Edge Radical Combination Pills -->
+          ${edges.map(edge => {
+            const x1 = edge.from.x + NODE_W;
+            const y1 = edge.from.y + NODE_H / 2;
+            const x2 = edge.to.x;
+            const y2 = edge.to.y + NODE_H / 2;
+            const midX = (x1 + x2) / 2;
+            const midY = (y1 + y2) / 2;
+            const isHighlighted = highlightedChars.has(edge.from.char) && highlightedChars.has(edge.to.char);
+            const label = edge.added.map(el => `+ ${el}`).join(" ");
+            const tip = edge.added.map(el => `${el} (${getCharMeta(el).hanViet}: ${getCharMeta(el).meaningVi})`).join(" + ");
+
+            return `
+              <div
+                title="Kết hợp thêm: ${tip}"
+                style="left: ${midX}px; top: ${midY}px; transform: translate(-50%, -50%);"
+                class="absolute z-10 px-2 py-0.5 rounded-full text-[11px] font-jp font-bold whitespace-nowrap shadow-sm border ${
+                  isHighlighted
+                    ? "bg-[#DC2626] text-white border-[#DC2626]"
+                    : "bg-white/95 text-[#57534E] border-[#E7E5DF]"
+                }"
+              >
+                ${label}
+              </div>
+            `;
+          }).join("")}
+
+          <!-- Node Cards -->
+          ${nodes.map(node => {
+            const isSelected = node.char === state.treeSelectedChar;
+            const isInPath = highlightedChars.has(node.char);
+            const hasKids = node.children && node.children.length > 0;
+
+            return `
+              <div
+                onclick="selectTreeNode('${node.char}')"
+                style="left: ${node.x}px; top: ${node.y}px; width: ${NODE_W}px; height: ${NODE_H}px;"
+                class="absolute z-10 rounded-xl p-2.5 cursor-pointer transition select-none flex items-center gap-2.5 border ${
+                  isSelected
+                    ? "bg-red-50 border-[#DC2626] ring-2 ring-red-200 shadow-md"
+                    : isInPath
+                      ? "bg-white border-red-300 shadow-sm"
+                      : "bg-white border-[#E7E5DF] hover:border-stone-400 shadow-sm"
+                }"
+              >
+                <div class="kanji-square w-12 h-12 rounded-lg border border-stone-200 flex items-center justify-center shrink-0">
+                  <span class="font-jp-serif text-2xl font-black ${isSelected ? "text-[#DC2626]" : "text-[#1C1917]"}">${node.char}</span>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-[11px] font-extrabold text-[#DC2626] truncate">${node.meta.hanViet}</span>
+                    ${node.kanjiObj ? `<span class="text-[10px] font-bold px-1.5 rounded bg-stone-100 text-stone-600">${node.kanjiObj.jlpt}</span>` : `<span class="text-[10px] font-bold px-1.5 rounded bg-amber-50 text-amber-700">Gốc</span>`}
+                  </div>
+                  <div class="text-xs font-medium text-[#1C1917] truncate mt-0.5">${node.meta.meaningVi}</div>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="text-[10px] text-stone-400">${node.meta.strokes} nét</span>
+                    ${hasKids ? `
+                      <button
+                        onclick="event.stopPropagation(); toggleCollapseNode('${node.id}')"
+                        class="text-[10px] font-bold px-1.5 py-0.2 rounded bg-stone-100 hover:bg-stone-200 text-stone-700"
+                        title="${node.isCollapsed ? 'Mở nhánh con' : 'Thu gọn nhánh con'}"
+                      >
+                        ${node.isCollapsed ? `▸ +${node.children.length}` : `▾ ${node.children.length}`}
+                      </button>
+                    ` : ""}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderTieredTreeCanvas(rootNode, highlightedChars) {
+  // Group nodes by depth level
+  const tiers = [];
+  function collect(n) {
+    if (!tiers[n.depth]) tiers[n.depth] = [];
+    tiers[n.depth].push(n);
+    n.children.forEach(collect);
+  }
+  collect(rootNode);
+
+  return `
+    <div class="p-4 sm:p-5 space-y-5 bg-[#FAF9F6] max-h-[640px] overflow-y-auto">
+      ${tiers.map((tierNodes, depth) => `
+        <div class="space-y-2.5">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md ${
+              depth === 0 ? "bg-[#DC2626] text-white" : "bg-stone-200 text-stone-800"
+            }">
+              ${depth === 0 ? "Tầng 0 · Bộ gốc" : `Tầng ${depth} · Mở rộng cấp ${depth}`}
+            </span>
+            <span class="text-xs text-stone-500">${tierNodes.length} chữ</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+            ${tierNodes.map(node => {
+              const isSelected = node.char === state.treeSelectedChar;
+              const isInPath = highlightedChars.has(node.char);
+              return `
+                <div
+                  onclick="selectTreeNode('${node.char}')"
+                  class="p-3 rounded-xl border bg-white cursor-pointer transition flex items-center gap-3 ${
+                    isSelected
+                      ? "border-[#DC2626] ring-2 ring-red-200 bg-red-50/40"
+                      : isInPath
+                        ? "border-red-300"
+                        : "border-[#E7E5DF] hover:border-stone-400"
+                  }"
+                >
+                  <div class="kanji-square w-12 h-12 rounded-lg border border-stone-200 flex items-center justify-center shrink-0">
+                    <span class="font-jp-serif text-2xl font-black text-[#1C1917]">${node.char}</span>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    ${depth > 0 && node.parentChar ? `
+                      <div class="text-[10px] font-bold text-[#DC2626] truncate">
+                        ${node.parentChar} + ${(node.edgeAdded || []).join(" + ")}
+                      </div>
+                    ` : ""}
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs font-extrabold text-[#1C1917]">${node.meta.hanViet}</span>
+                      ${node.kanjiObj ? `<span class="text-[10px] font-bold px-1.5 rounded bg-stone-100 text-stone-600">${node.kanjiObj.jlpt}</span>` : ""}
+                    </div>
+                    <div class="text-xs text-[#57534E] truncate">${node.meta.meaningVi}</div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+function renderDictTab() {
+  const q = state.dictSearch.trim().toLowerCase();
+  const filtered = KANJI_DB.filter(k => {
+    if (state.dictJlpt !== "ALL" && k.jlpt !== state.dictJlpt) return false;
+    if (state.dictRadicalFilter) {
+      const hasRad = k.components.some(c => matchesComponent(c, state.dictRadicalFilter, true));
+      if (!hasRad) return false;
+    }
+    if (!q) return true;
+    return (
+      k.kanji.includes(q) ||
+      k.hanViet.toLowerCase().includes(q) ||
+      k.meaningVi.toLowerCase().includes(q) ||
+      k.on.toLowerCase().includes(q) ||
+      k.kun.toLowerCase().includes(q)
+    );
+  });
+
+  return `
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-5 animate-fade">
+      <div class="card-washi rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div>
+            <h1 class="text-xl font-extrabold text-[#1C1917]">Từ điển Hán Tự &amp; Chiết tự</h1>
+            <p class="text-xs text-[#78716C]">Tra cứu theo mặt chữ, âm Hán Việt, nghĩa tiếng Việt, On/Kun hoặc mở nhanh Sơ đồ cây Kanji</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input
+              type="text"
+              value="${escapeHtml(state.dictSearch)}"
+              oninput="state.dictSearch = this.value; render();"
+              placeholder="Tìm Kanji, Hán Việt, nghĩa..."
+              class="px-3.5 py-2 text-sm rounded-xl border border-[#D6D3CD] bg-[#FAF9F6] focus:bg-white focus:outline-none focus:border-[#DC2626] w-60"
+            />
+            <select onchange="state.dictJlpt = this.value; render();" class="px-3 py-2 text-sm rounded-xl border border-[#D6D3CD] bg-white font-semibold">
+              <option value="ALL" ${state.dictJlpt === "ALL" ? "selected" : ""}>Tất cả JLPT</option>
+              <option value="N5" ${state.dictJlpt === "N5" ? "selected" : ""}>JLPT N5</option>
+              <option value="N4" ${state.dictJlpt === "N4" ? "selected" : ""}>JLPT N4</option>
+              <option value="N3" ${state.dictJlpt === "N3" ? "selected" : ""}>JLPT N3</option>
+              <option value="N2" ${state.dictJlpt === "N2" ? "selected" : ""}>JLPT N2</option>
+              <option value="N1" ${state.dictJlpt === "N1" ? "selected" : ""}>JLPT N1</option>
+            </select>
+            ${state.dictRadicalFilter ? `
+              <button onclick="state.dictRadicalFilter=''; render();" class="px-3 py-2 rounded-xl bg-red-50 text-[#DC2626] border border-red-200 text-xs font-bold">
+                Bộ: ${state.dictRadicalFilter} ✕
+              </button>
+            ` : ""}
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        ${filtered.map(k => `
+          <div class="card-washi rounded-2xl p-4 flex flex-col justify-between hover:border-stone-400 transition">
+            <div>
+              <div class="flex items-start gap-3.5">
+                <div onclick="openKanjiModal('${k.kanji}')" class="kanji-square w-16 h-16 rounded-xl border border-[#E7E5DF] flex items-center justify-center shrink-0 cursor-pointer hover:border-[#DC2626]">
+                  <span class="font-jp-serif text-4xl font-black text-[#1C1917]">${k.kanji}</span>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-sm font-extrabold text-[#DC2626]">${k.hanViet}</span>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-stone-100 text-stone-700">${k.jlpt} · ${k.strokes} nét</span>
+                  </div>
+                  <div class="text-sm font-bold text-[#1C1917] mt-0.5">${k.meaningVi}</div>
+                  <div class="text-xs text-[#78716C] mt-1 truncate font-jp">On: ${k.on || "—"}</div>
+                  <div class="text-xs text-[#78716C] truncate font-jp">Kun: ${k.kun || "—"}</div>
+                </div>
+              </div>
+
+              <!-- Decomposition Pills -->
+              <div class="mt-3 pt-2.5 border-t border-stone-100 flex items-center gap-1 flex-wrap">
+                <span class="text-[11px] text-stone-400 mr-1">Cấu tạo:</span>
+                ${k.components.map(c => `
+                  <button
+                    onclick="openTreeAt('${c}', '${k.kanji}')"
+                    class="px-2 py-0.5 rounded-md bg-[#FAF9F6] hover:bg-red-50 border border-[#E7E5DF] hover:border-red-200 text-xs font-jp font-semibold text-[#1C1917]"
+                    title="Xem sơ đồ cây từ ${c}"
+                  >
+                    ${c} <span class="text-[10px] text-stone-500">${getCharMeta(c).hanViet}</span>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+
+            <div class="mt-3 pt-2.5 border-t border-stone-100 flex items-center justify-between gap-2">
+              <button
+                onclick="openTreeAt('${k.kanji}', '${k.kanji}')"
+                class="text-xs font-bold text-[#DC2626] hover:underline flex items-center gap-1"
+              >
+                <span>🌳 Sơ đồ cây</span>
+              </button>
+              <div class="flex items-center gap-1.5">
+                <button onclick="openKanjiModal('${k.kanji}')" class="px-2.5 py-1 rounded-lg border border-[#E7E5DF] text-xs font-semibold hover:bg-stone-50">Chi tiết</button>
+                <button onclick="addToSRS('${k.kanji}')" class="px-2.5 py-1 rounded-lg bg-stone-900 text-white text-xs font-semibold hover:bg-stone-700">+ SRS</button>
+              </div>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+}
+
+function renderRadicalsTab() {
+  const q = state.radSearch.trim().toLowerCase();
+  const filtered = KANGXI_RAW.filter(([id, char, vars, strokes, hanViet, nameVi, meaningVi]) => {
+    if (state.radStrokeFilter !== "ALL" && String(strokes) !== state.radStrokeFilter) return false;
+    if (!q) return true;
+    return (
+      char.includes(q) ||
+      (vars && vars.includes(q)) ||
+      hanViet.toLowerCase().includes(q) ||
+      nameVi.toLowerCase().includes(q) ||
+      meaningVi.toLowerCase().includes(q) ||
+      String(id) === q
+    );
+  });
+
+  const strokeCounts = [...new Set(KANGXI_RAW.map(r => r[3]))].sort((a, b) => a - b);
+
+  return `
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-5 animate-fade">
+      <div class="card-washi rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-xl font-extrabold text-[#1C1917]">214 Bộ Thủ Khang Hi</h1>
+          <p class="text-xs text-[#78716C]">Bấm vào bất kỳ bộ thủ nào để mở ngay Sơ đồ cây Kanji phát triển từ bộ thủ đó</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input
+            type="text"
+            value="${escapeHtml(state.radSearch)}"
+            oninput="state.radSearch = this.value; render();"
+            placeholder="Tìm số bộ, Hán Việt, nghĩa..."
+            class="px-3.5 py-2 text-sm rounded-xl border border-[#D6D3CD] bg-[#FAF9F6] focus:bg-white focus:outline-none focus:border-[#DC2626] w-60"
+          />
+          <select onchange="state.radStrokeFilter = this.value; render();" class="px-3 py-2 text-sm rounded-xl border border-[#D6D3CD] bg-white font-semibold">
+            <option value="ALL" ${state.radStrokeFilter === "ALL" ? "selected" : ""}>Tất cả số nét</option>
+            ${strokeCounts.map(s => `<option value="${s}" ${state.radStrokeFilter === String(s) ? "selected" : ""}>${s} nét</option>`).join("")}
+          </select>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        ${filtered.map(([id, char, vars, strokes, hanViet, nameVi, meaningVi]) => `
+          <div class="card-washi rounded-2xl p-3.5 flex flex-col justify-between hover:border-[#DC2626] transition group">
+            <div>
+              <div class="flex items-center justify-between text-[11px] text-stone-400 font-bold">
+                <span>#${id}</span>
+                <span>${strokes} nét</span>
+              </div>
+              <div class="my-2 flex items-baseline justify-center gap-1.5">
+                <span class="font-jp-serif text-4xl font-black text-[#1C1917] group-hover:text-[#DC2626] transition">${char}</span>
+                ${vars ? `<span class="font-jp text-sm text-stone-400">(${vars})</span>` : ""}
+              </div>
+              <div class="text-center">
+                <div class="text-xs font-extrabold text-[#DC2626]">${hanViet}</div>
+                <div class="text-xs font-medium text-[#1C1917] line-clamp-1 mt-0.5">${meaningVi}</div>
+              </div>
+            </div>
+
+            <button
+              onclick="openTreeAt('${char}', '${char}')"
+              class="mt-3 w-full py-1.5 rounded-lg bg-[#FAF9F6] group-hover:bg-[#DC2626] text-[#1C1917] group-hover:text-white border border-[#E7E5DF] group-hover:border-[#DC2626] text-[11px] font-bold transition"
+            >
+              🌳 Xem cây Kanji
+            </button>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+}
+
+function renderSrsTab() {
+  if (state.srsDeck.length === 0) {
+    return `
+      <div class="max-w-xl mx-auto px-4 py-16 text-center space-y-4">
+        <div class="text-4xl">🗂️</div>
+        <h2 class="text-xl font-extrabold">Bộ thẻ SRS đang trống</h2>
+        <p class="text-sm text-stone-600">Hãy thêm chữ Kanji từ Sơ đồ cây Kanji hoặc Từ điển Hán Tự để bắt đầu ôn tập ngắt quãng.</p>
+        <button onclick="setTab('tree')" class="px-4 py-2.5 rounded-xl bg-[#DC2626] text-white text-sm font-bold">Mở Sơ đồ cây Kanji</button>
+      </div>
+    `;
+  }
+
+  const idx = state.srsIndex % state.srsDeck.length;
+  const card = state.srsDeck[idx];
+  const k = KANJI_MAP[card.kanji] || KANJI_DB[0];
+
+  return `
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 py-8 space-y-6 animate-fade">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="text-xl font-extrabold text-[#1C1917]">Flashcard SRS (Lặp lại ngắt quãng)</h1>
+          <p class="text-xs text-[#78716C]">Thẻ ${idx + 1} / ${state.srsDeck.length} · Bấm vào thẻ để lật xem chiết tự &amp; âm đọc</p>
+        </div>
+        <button onclick="openTreeAt('${k.kanji}', '${k.kanji}')" class="px-3 py-1.5 rounded-xl border border-[#D6D3CD] bg-white text-xs font-bold hover:border-[#DC2626]">
+          🌳 Xem trong Sơ đồ cây
+        </button>
+      </div>
+
+      <!-- 3D Flip Card -->
+      <div class="perspective-1200 h-80 cursor-pointer" onclick="state.srsFlipped = !state.srsFlipped; render();">
+        <div class="relative w-full h-full transition-transform duration-500 transform-style-3d ${state.srsFlipped ? "rotate-y-180" : ""}">
+          <!-- Front -->
+          <div class="absolute inset-0 backface-hidden card-washi rounded-3xl p-6 flex flex-col items-center justify-center">
+            <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-stone-100 text-stone-600 mb-4">${k.jlpt} · ${k.strokes} nét</span>
+            <div class="kanji-square w-36 h-36 rounded-2xl border border-[#E7E5DF] flex items-center justify-center">
+              <span class="font-jp-serif text-7xl font-black text-[#1C1917]">${k.kanji}</span>
+            </div>
+            <p class="text-xs text-stone-400 mt-5">Nhấp để lật mặt sau</p>
+          </div>
+
+          <!-- Back -->
+          <div class="absolute inset-0 backface-hidden rotate-y-180 card-washi rounded-3xl p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+              <div class="flex items-center gap-3">
+                <span class="font-jp-serif text-4xl font-black text-[#DC2626]">${k.kanji}</span>
+                <div>
+                  <div class="text-base font-extrabold text-[#1C1917]">${k.hanViet} · ${k.meaningVi}</div>
+                  <div class="text-xs text-stone-500 font-jp">On: ${k.on || "—"} | Kun: ${k.kun || "—"}</div>
+                </div>
+              </div>
+              <span class="text-xs font-semibold px-2 py-1 rounded bg-red-50 text-[#DC2626]">
+                Bộ: ${k.components.join(" + ")}
+              </span>
+            </div>
+
+            <div class="space-y-2 my-auto">
+              ${(k.examples || []).map(ex => `
+                <div class="px-3.5 py-2 rounded-xl bg-[#FAF9F6] border border-[#E7E5DF] flex items-center justify-between">
+                  <span class="font-jp text-lg font-bold">${ex.f}</span>
+                  <span class="text-xs text-stone-600">${ex.m}</span>
+                </div>
+              `).join("")}
+            </div>
+
+            <div class="text-center text-[11px] text-stone-400">Đánh giá mức độ ghi nhớ bên dưới</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rating Controls -->
+      <div class="grid grid-cols-4 gap-2.5">
+        <button onclick="rateSRS(0)" class="py-2.5 rounded-xl bg-red-50 hover:bg-red-100 text-[#DC2626] border border-red-200 text-xs font-extrabold">Quên (1p)</button>
+        <button onclick="rateSRS(1)" class="py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-extrabold">Khó (12g)</button>
+        <button onclick="rateSRS(2)" class="py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-extrabold">Tốt (1 ngày)</button>
+        <button onclick="rateSRS(3)" class="py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-extrabold">Dễ (4 ngày)</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderKanjiModal() {
+  const ch = state.selectedKanjiModal;
+  if (!ch || !KANJI_MAP[ch]) return "";
+  const k = KANJI_MAP[ch];
+
+  return `
+    <div onclick="state.selectedKanjiModal = null; render();" class="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4">
+      <div onclick="event.stopPropagation()" class="card-washi rounded-3xl max-w-lg w-full p-6 space-y-5 animate-fade">
+        <div class="flex items-start justify-between gap-4">
+          <div class="flex items-center gap-4">
+            <div class="kanji-square w-24 h-24 rounded-2xl border border-[#E7E5DF] flex items-center justify-center">
+              <span class="font-jp-serif text-6xl font-black text-[#1C1917]">${k.kanji}</span>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-lg font-extrabold text-[#DC2626]">${k.hanViet}</span>
+                <span class="text-xs font-bold px-2 py-0.5 rounded bg-stone-900 text-white">${k.jlpt}</span>
+                <span class="text-xs text-stone-500">${k.strokes} nét</span>
+              </div>
+              <p class="text-lg font-bold text-[#1C1917] mt-1">${k.meaningVi}</p>
+              <div class="text-xs text-stone-600 mt-1.5 font-jp">
+                <div><strong>On'yomi:</strong> ${k.on || "—"}</div>
+                <div><strong>Kun'yomi:</strong> ${k.kun || "—"}</div>
+              </div>
+            </div>
+          </div>
+          <button onclick="state.selectedKanjiModal = null; render();" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 font-bold">✕</button>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-[#FAF9F6] border border-[#E7E5DF] space-y-2">
+          <div class="text-xs font-bold text-stone-500 uppercase">Phân tích thành phần cấu tạo</div>
+          <div class="flex items-center gap-2 flex-wrap">
+            ${k.components.map((c, i) => `
+              ${i > 0 ? `<span class="font-bold text-stone-400">+</span>` : ""}
+              <button onclick="state.selectedKanjiModal = null; openTreeAt('${c}', '${k.kanji}');" class="px-3 py-1.5 rounded-xl bg-white border border-[#E7E5DF] hover:border-[#DC2626] flex items-center gap-2">
+                <span class="font-jp-serif text-xl font-bold">${c}</span>
+                <div class="text-left">
+                  <div class="text-[11px] font-extrabold text-[#DC2626]">${getCharMeta(c).hanViet}</div>
+                  <div class="text-[10px] text-stone-500">${getCharMeta(c).meaningVi}</div>
+                </div>
+              </button>
+            `).join("")}
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="text-xs font-bold text-stone-500 uppercase">Từ vựng ghép mẫu</div>
+          ${(k.examples || []).map(ex => `
+            <div class="px-3.5 py-2.5 rounded-xl bg-[#FAF9F6] border border-[#E7E5DF] flex items-center justify-between">
+              <span class="font-jp text-base font-bold">${ex.f}</span>
+              <span class="text-xs text-stone-600">${ex.m}</span>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button onclick="state.selectedKanjiModal = null; openTreeAt('${k.kanji}', '${k.kanji}');" class="px-4 py-2 rounded-xl border border-[#D6D3CD] text-xs font-bold hover:bg-stone-50">
+            🌳 Mở Sơ đồ cây Kanji
+          </button>
+          <button onclick="addToSRS('${k.kanji}')" class="px-4 py-2 rounded-xl bg-[#DC2626] text-white text-xs font-bold hover:bg-red-700">
+            + Thêm vào Flashcard SRS
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+// ======================== EVENT HANDLERS ========================
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+window.setTab = function(tab) {
+  state.activeTab = tab;
+  render();
+};
+
+window.setTreeRoot = function(ch) {
+  state.treeRoot = ch;
+  state.treeSearch = "";
+  state.treeSelectedChar = ch;
+  state.treeCollapsed = new Set();
+  render();
+};
+
+window.openTreeAt = function(rootCh, selectedCh) {
+  state.activeTab = "tree";
+  state.treeRoot = rootCh;
+  state.treeSelectedChar = selectedCh || rootCh;
+  state.treeSearch = "";
+  state.treeCollapsed = new Set();
+  render();
+};
+
+window.onTreeSearchInput = function(val) {
+  state.treeSearch = val;
+  render();
+};
+
+window.setTreeDepth = function(d) {
+  state.treeMaxDepth = d;
+  render();
+};
+
+window.setTreeJlpt = function(val) {
+  state.treeJlpt = val;
+  render();
+};
+
+window.toggleTreeVariants = function() {
+  state.treeIncludeVariants = !state.treeIncludeVariants;
+  render();
+};
+
+window.setTreeLayout = function(mode) {
+  state.treeLayoutMode = mode;
+  render();
+};
+
+window.adjustTreeZoom = function(delta) {
+  state.treeZoom = Math.min(1.4, Math.max(0.65, Number((state.treeZoom + delta).toFixed(2))));
+  render();
+};
+
+window.selectTreeNode = function(ch) {
+  state.treeSelectedChar = ch;
+  render();
+};
+
+window.toggleCollapseNode = function(nodeId) {
+  if (state.treeCollapsed.has(nodeId)) {
+    state.treeCollapsed.delete(nodeId);
+  } else {
+    state.treeCollapsed.add(nodeId);
+  }
+  render();
+};
+
+window.openKanjiModal = function(ch) {
+  state.selectedKanjiModal = ch;
+  render();
+};
+
+window.rateSRS = function(grade) {
+  const idx = state.srsIndex % state.srsDeck.length;
+  const item = state.srsDeck[idx];
+  const intervals = [0.001, 0.5, 1, 4];
+  item.interval = intervals[grade];
+  item.reps += 1;
+  item.due = Date.now() + item.interval * 86400000;
+  saveSRS();
+  state.srsFlipped = false;
+  state.srsIndex = (idx + 1) % state.srsDeck.length;
+  render();
+};
+
+function render() {
+  const app = document.getElementById("app");
+  let bodyHtml = "";
+  if (state.activeTab === "tree") bodyHtml = renderTreeTab();
+  else if (state.activeTab === "dict") bodyHtml = renderDictTab();
+  else if (state.activeTab === "radicals") bodyHtml = renderRadicalsTab();
+  else if (state.activeTab === "srs") bodyHtml = renderSrsTab();
+
+  app.innerHTML = `
+    ${renderHeader()}
+    <main class="flex-1">${bodyHtml}</main>
+    ${renderKanjiModal()}
+    ${state.toast ? `
+      <div class="fixed bottom-5 right-5 z-50 bg-[#1C1917] text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg border border-stone-700 animate-fade">
+        ${state.toast}
+      </div>
+    ` : ""}
+  `;
+}
+
+render();
+  </script>
+</body>
+</html>
